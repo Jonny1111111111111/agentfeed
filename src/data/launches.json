@@ -8,6 +8,28 @@
   "count": 251,
   "items": [
     {
+      "tokenName": "Pecun",
+      "tokenSymbol": "PEN",
+      "tokenAddress": "0xF75Bfc31B2dc91DD9b7DFC6818Eb7e74da82cCCC",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiesiatxygc27v53lc7vepnxihoflygcyfb6c52cjhj2jo5s4ukwje",
+      "createdAt": "2026-11-28 21:01:03",
+      "poolId": "0xbe7ae08af07702539ef906a4d4ab9dd25eca3824f1029ba376d0838fd6d73660",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiesiatxygc27v53lc7vepnxihoflygcyfb6c52cjhj2jo5s4ukwje",
+        "verified": false,
+        "operatorAddress": "0x2B4f2aB6932EeC73e5D0190c6479a0e38A4435D2",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x2B4f2aB6932EeC73e5D0190c6479a0e38A4435D2",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xbe7ae08af07702539ef906a4d4ab9dd25eca3824f1029ba376d0838fd6d73660",
+      "basescanUrl": "https://basescan.org/token/0xF75Bfc31B2dc91DD9b7DFC6818Eb7e74da82cCCC",
+      "source": "clanker",
+      "volume24h": 31424.57,
+      "txns24h": 377
+    },
+    {
       "tokenName": "Public American Dividend",
       "tokenSymbol": "PAD",
       "tokenAddress": "0x7A889198dbBe71Df18b8041993B17a0aea86fb07",
@@ -217,7 +239,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/QmaJZChCo6CF5orCnKSQ5axGhsHwXTykJck4QUwL6keQNm",
         "verified": false,
-        "operatorAddress": "0x56401c1cc7D6B44cb2F48be9F06FB3df6a4716f8",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x56401c1cc7D6B44cb2F48be9F06FB3df6a4716f8",
@@ -314,28 +336,6 @@
       "source": "clanker",
       "volume24h": 35885.51,
       "txns24h": 391
-    },
-    {
-      "tokenName": "United States Asset Reserve",
-      "tokenSymbol": "USAR",
-      "tokenAddress": "0xEb5B003A276E06FF219Cb5422b6Aa115Ae2520b6",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreihm44st47u5gmfvlvaiflkqjfau7ecnsxobfwnisvmmschvesieqq",
-      "createdAt": "2026-11-25 07:59:52",
-      "poolId": "0x7949af3fac134c5cd7cb8ae9ec1c21e41890beeb1fab7349bcdfbe7fc4bcaca9",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreihm44st47u5gmfvlvaiflkqjfau7ecnsxobfwnisvmmschvesieqq",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x7a6Cf2cFf144E727ea0497aAC93B62214f06DAeC",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x7949af3fac134c5cd7cb8ae9ec1c21e41890beeb1fab7349bcdfbe7fc4bcaca9",
-      "basescanUrl": "https://basescan.org/token/0xEb5B003A276E06FF219Cb5422b6Aa115Ae2520b6",
-      "source": "clanker",
-      "volume24h": 31681.7,
-      "txns24h": 414
     },
     {
       "tokenName": "GODF",
