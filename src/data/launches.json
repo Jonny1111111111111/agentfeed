@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 251,
+  "count": 250,
   "items": [
+    {
+      "tokenName": "United States Asset Reserve",
+      "tokenSymbol": "USAR",
+      "tokenAddress": "0x61f3db14A59b971a5Bf31DFF8824FA699CBA7054",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeif3qvcje3tbhl3vzinjrmlohc6mmw5c23bjnnp5sqaiclcs6sev6a",
+      "createdAt": "2026-11-28 21:25:31",
+      "poolId": "0x7946bbc8699414f76aead26d8df55d318da4cabab180804c03fc0e9ae48bcb58",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeif3qvcje3tbhl3vzinjrmlohc6mmw5c23bjnnp5sqaiclcs6sev6a",
+        "verified": false,
+        "operatorAddress": "0x5E9a940C7642543C53D9a42f3b66dDbCbb780260",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x5E9a940C7642543C53D9a42f3b66dDbCbb780260",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x7946bbc8699414f76aead26d8df55d318da4cabab180804c03fc0e9ae48bcb58",
+      "basescanUrl": "https://basescan.org/token/0x61f3db14A59b971a5Bf31DFF8824FA699CBA7054",
+      "source": "clanker",
+      "volume24h": 18120.07,
+      "txns24h": 269
+    },
     {
       "tokenName": "Pecun",
       "tokenSymbol": "PEN",
@@ -316,28 +338,6 @@
       "txns24h": 373
     },
     {
-      "tokenName": "United States Energy Fund",
-      "tokenSymbol": "USEF",
-      "tokenAddress": "0x673aC13487cC159956ae65673281f19fE2c3384F",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeieapsq6nvfjhzajed7aajiw2tz7a6zjk5cl3rh4ogql5pd6aqzk2m",
-      "createdAt": "2026-11-25 08:31:01",
-      "poolId": "0x4f164167a454c7ebeb5a977ed2c8936d351fd35b8c2bfc480698cc60b9b2cbbf",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeieapsq6nvfjhzajed7aajiw2tz7a6zjk5cl3rh4ogql5pd6aqzk2m",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0xd7122D8b29C510B5fFF8d4c37931c8e38aD70504",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x4f164167a454c7ebeb5a977ed2c8936d351fd35b8c2bfc480698cc60b9b2cbbf",
-      "basescanUrl": "https://basescan.org/token/0x673aC13487cC159956ae65673281f19fE2c3384F",
-      "source": "clanker",
-      "volume24h": 35885.51,
-      "txns24h": 391
-    },
-    {
       "tokenName": "GODF",
       "tokenSymbol": "GODF",
       "tokenAddress": "0xAFDc39Bd54Fe8c7a8f71df6f5232AA019847BfC2",
@@ -424,28 +424,6 @@
       "source": "clanker",
       "volume24h": 10828.6,
       "txns24h": 588
-    },
-    {
-      "tokenName": "United States Water Reserve",
-      "tokenSymbol": "USWR",
-      "tokenAddress": "0x7f7eec4945d810af00EfD3065D6701e4675F56F7",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreibubdmveqo6dqco7fohija3w3yorqlq4z4d7gjm4t2i73nimnt77m",
-      "createdAt": "2026-11-19 02:26:02",
-      "poolId": "0xc2a31e224d83c84e284a98096042e77f7db62707b69bdb589cbce4f69b713cdb",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibubdmveqo6dqco7fohija3w3yorqlq4z4d7gjm4t2i73nimnt77m",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0xD076d551222E98591Ef86D3FE806Bf1f4F400220",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xc2a31e224d83c84e284a98096042e77f7db62707b69bdb589cbce4f69b713cdb",
-      "basescanUrl": "https://basescan.org/token/0x7f7eec4945d810af00EfD3065D6701e4675F56F7",
-      "source": "clanker",
-      "volume24h": 9447.73,
-      "txns24h": 143
     },
     {
       "tokenName": "Revvy",
