@@ -1,36 +1,260 @@
 {
-  "generatedAt": "2026-11-30T05:28:59.707Z",
+  "generatedAt": "2026-11-30T17:57:50.685Z",
   "source": "clanker.world API + v4 factory 0xE85A59c628F7d27878ACeB4bf3b35733630083a9",
   "factory": "0xE85A59c628F7d27878ACeB4bf3b35733630083a9",
   "sources": {
-    "api": 683,
+    "api": 697,
     "chain": 0,
     "persisted": 20
   },
-  "count": 20,
+  "count": 24,
   "addresses": [
+    "0x2730260dafdce37038af9beadfc4ed1f5e54f166",
+    "0x5fe14a8aea1253cdfe977a8424064fd562447182",
+    "0x01312d057c5980b509d0e15edc7767c0a4c44954",
+    "0xb20dda3aae60ff5879120b51c16c74f49b2f6f0b",
+    "0x1db967bb61c2388416cffa70340b4c7aad6b0c14",
+    "0x339491d746d30f3bbbef30e30fda2658477ee44f",
+    "0x5da60cdae40716c15707f0587b53967c8d6e20d9",
+    "0x238791d218f14695256283165d939d2cfed37666",
+    "0xcc4cf609c48aeee22a004410de57f01bbb78027f",
+    "0x1174585314fc10f1e132751e18dabd70f8298e87",
     "0x291edb65f6473e7d07ab21bebea914fd007a627a",
     "0xdff44db0b2df2a4726caf277ae9f6904be4acf2d",
     "0xca37f87f0ae7656068d7eca99389fbff5b325668",
-    "0xb1b19cb3234e438bb8e6bff0725fa59a287c969f",
-    "0xd2c8c3646295c21c3e9f607e9f516e3cfdba0b6c",
     "0x1345d1079acf27302a74cdc9b0705ffe20678fe1",
     "0x61f3db14a59b971a5bf31dff8824fa699cba7054",
     "0xf75bfc31b2dc91dd9b7dfc6818eb7e74da82cccc",
     "0x7a889198dbbe71df18b8041993b17a0aea86fb07",
     "0x1427b63009cd44b88f54dcdeb63fd1e00a22fd8e",
     "0x6ac8b30e6176dfe636ebf02cf5679a72bb48d4f5",
-    "0xed9b310fdb1a855a74b8e59773379af131909239",
-    "0xb3ca3148e37f1eb70eb0f15408eb3e15dcb07c5e",
     "0xf26f9b39c46a10640c6c37c2df881a31e1ade2ef",
-    "0x5ce95d5f475d9445c0300fcd0d587de4b31082ca",
-    "0xc0d5b8e1e6d3c96b6913a3b43f5e3ccb98a03938",
     "0xafdc39bd54fe8c7a8f71df6f5232aa019847bfc2",
     "0x6e532be6f237ebb9a975ee8a518c80ca2da62212",
     "0x74b48de489e0b1cc9f6a7c8628fcee6f84327a9e",
     "0x3441e8fcdd380c4e7f5c7f55ccd599b2a2afcccc"
   ],
   "items": [
+    {
+      "tokenName": "American Bitcoin Reserve",
+      "tokenSymbol": "ABR",
+      "tokenAddress": "0x2730260DafDce37038AF9BEAdfC4Ed1f5e54f166",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreid33lrlhmaav2n2osqexow525o6s3j5eqh4lwr5xhqvcxep2gd7cy",
+      "createdAt": "2026-11-30 17:26:42",
+      "poolId": "0xbe86962563075a49b566f17832f8b1122a229ffdbf175766d26194d7bff6b59d",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreid33lrlhmaav2n2osqexow525o6s3j5eqh4lwr5xhqvcxep2gd7cy",
+        "verified": false,
+        "operatorAddress": "0xB20E7D9b4DA77c498639879575693137099f2b9c",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xB20E7D9b4DA77c498639879575693137099f2b9c",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xbe86962563075a49b566f17832f8b1122a229ffdbf175766d26194d7bff6b59d",
+      "basescanUrl": "https://basescan.org/token/0x2730260DafDce37038AF9BEAdfC4Ed1f5e54f166",
+      "source": "clanker",
+      "volume24h": 39832.13,
+      "txns24h": 148
+    },
+    {
+      "tokenName": "Aura Final Boss",
+      "tokenSymbol": "Kimchi",
+      "tokenAddress": "0x5Fe14a8AeA1253Cdfe977A8424064Fd562447182",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreigpgbn47mbu7zbnhwtgbdl6mdpknllsel3ymog32yugrl5jm5xyby",
+      "createdAt": "2026-11-30 17:10:33",
+      "poolId": "0x4ab36feb07037f9f36fd46fd242ae14f6e3c19fb775573a11706d6efd567c0f0",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreigpgbn47mbu7zbnhwtgbdl6mdpknllsel3ymog32yugrl5jm5xyby",
+        "verified": false,
+        "operatorAddress": "0xb0391b2Dfe35f6697a04B29C079Bd3C638DBB72B",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xb0391b2Dfe35f6697a04B29C079Bd3C638DBB72B",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x4ab36feb07037f9f36fd46fd242ae14f6e3c19fb775573a11706d6efd567c0f0",
+      "basescanUrl": "https://basescan.org/token/0x5Fe14a8AeA1253Cdfe977A8424064Fd562447182",
+      "source": "clanker",
+      "volume24h": 17085.71,
+      "txns24h": 116
+    },
+    {
+      "tokenName": "Anthropic PreStocks",
+      "tokenSymbol": "ANTHROPIC",
+      "tokenAddress": "0x01312d057C5980b509D0e15edC7767C0A4c44954",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiak545k35nnimspgtvff6yclex6ses6lniczhvm4agsbqmjwqakmu",
+      "createdAt": "2026-11-30 16:09:46",
+      "poolId": "0x24be744af3d5da29698159528e5103dbb9371c2528c89f680359b844f0db3aec",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiak545k35nnimspgtvff6yclex6ses6lniczhvm4agsbqmjwqakmu",
+        "verified": false,
+        "operatorAddress": "0x52316cB412CADFC919644be81Bc3165A393b11a8",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x52316cB412CADFC919644be81Bc3165A393b11a8",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x24be744af3d5da29698159528e5103dbb9371c2528c89f680359b844f0db3aec",
+      "basescanUrl": "https://basescan.org/token/0x01312d057C5980b509D0e15edC7767C0A4c44954",
+      "source": "clanker",
+      "volume24h": 17071.51,
+      "txns24h": 164
+    },
+    {
+      "tokenName": "UBR",
+      "tokenSymbol": "UBR",
+      "tokenAddress": "0xB20Dda3aae60fF5879120b51C16C74f49b2F6f0b",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeia73ub7ddmxszgmsgrcrvpw4wmh3bvvvworew7xsiqec3ngw4vlaa",
+      "createdAt": "2026-11-30 14:19:59",
+      "poolId": "0xb02e717fac850db9d600758e802c42c8064d817c85b836ea24daafea064ef970",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeia73ub7ddmxszgmsgrcrvpw4wmh3bvvvworew7xsiqec3ngw4vlaa",
+        "verified": false,
+        "operatorAddress": "0xCB2eC39256B175eb5A170D1dDc9107f58043A442",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xCB2eC39256B175eb5A170D1dDc9107f58043A442",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xb02e717fac850db9d600758e802c42c8064d817c85b836ea24daafea064ef970",
+      "basescanUrl": "https://basescan.org/token/0xB20Dda3aae60fF5879120b51C16C74f49b2F6f0b",
+      "source": "clanker",
+      "volume24h": 11120.44,
+      "txns24h": 1080
+    },
+    {
+      "tokenName": "American Bitcoin Reserve",
+      "tokenSymbol": "ABR",
+      "tokenAddress": "0x1db967Bb61c2388416cFfA70340B4c7aaD6B0C14",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreibi27duurdkxo3tmvxdpzhdnztckohalgvzfje7cmejc4qmftx4aq",
+      "createdAt": "2026-11-30 12:25:51",
+      "poolId": "0xfa21eb151c8390bcafce266c0d0f00159aaa457705ee677f7b98fdd8f60aa920",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibi27duurdkxo3tmvxdpzhdnztckohalgvzfje7cmejc4qmftx4aq",
+        "verified": false,
+        "operatorAddress": "0x965c0BDA0C5113b8B2721Ab25D33DC4A6123149B",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x965c0BDA0C5113b8B2721Ab25D33DC4A6123149B",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xfa21eb151c8390bcafce266c0d0f00159aaa457705ee677f7b98fdd8f60aa920",
+      "basescanUrl": "https://basescan.org/token/0x1db967Bb61c2388416cFfA70340B4c7aaD6B0C14",
+      "source": "clanker",
+      "volume24h": 56645.74,
+      "txns24h": 1787
+    },
+    {
+      "tokenName": "United States Asset Reserve",
+      "tokenSymbol": "USAR",
+      "tokenAddress": "0x339491D746d30f3BBBEf30E30fDA2658477Ee44F",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreihr24vpkoeuwikcmiudsdkua2bsox3rwgzt3t7nnuy2hrtqvctniu",
+      "createdAt": "2026-11-30 12:23:14",
+      "poolId": "0x5241ce1c3063e6e7b853596070313465dbc1c4a544a503c9068a9b3883cc7e9b",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreihr24vpkoeuwikcmiudsdkua2bsox3rwgzt3t7nnuy2hrtqvctniu",
+        "verified": false,
+        "operatorAddress": "0xA62f0DaaBC1d1C09709cb7F262C3D68B8F32D3Be",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xA62f0DaaBC1d1C09709cb7F262C3D68B8F32D3Be",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x5241ce1c3063e6e7b853596070313465dbc1c4a544a503c9068a9b3883cc7e9b",
+      "basescanUrl": "https://basescan.org/token/0x339491D746d30f3BBBEf30E30fDA2658477Ee44F",
+      "source": "clanker",
+      "volume24h": 21152.92,
+      "txns24h": 1662
+    },
+    {
+      "tokenName": "NATIONAL POWER RESERVE TOKEN",
+      "tokenSymbol": "NPR",
+      "tokenAddress": "0x5Da60cdaE40716c15707f0587B53967c8D6E20d9",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreigtikfc6twah5327quewfujrspybdqtkydaabx56toijqbk2d33vi",
+      "createdAt": "2026-11-30 10:09:48",
+      "poolId": "0xfc69780f2401cd413c52434633b9672f2da7b8cd882de9edb58003099765246c",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreigtikfc6twah5327quewfujrspybdqtkydaabx56toijqbk2d33vi",
+        "verified": false,
+        "operatorAddress": "0xf222429D11141810835754BAa3B4270E4e707b39",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xf222429D11141810835754BAa3B4270E4e707b39",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xfc69780f2401cd413c52434633b9672f2da7b8cd882de9edb58003099765246c",
+      "basescanUrl": "https://basescan.org/token/0x5Da60cdaE40716c15707f0587B53967c8D6E20d9",
+      "source": "clanker",
+      "volume24h": 21805.97,
+      "txns24h": 2325
+    },
+    {
+      "tokenName": "National Cybersecurity Protocol",
+      "tokenSymbol": "NCSP",
+      "tokenAddress": "0x238791D218F14695256283165d939D2cFeD37666",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeieg6rvgfrqyncquyo3vokrxqtxc2noulaayrffrew4vrvtgsazhoy",
+      "createdAt": "2026-11-30 05:32:45",
+      "poolId": "0x5512e1ad9870838191cfcc1dac5eac4c101a2584dd81d4908293d5f153a43e12",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeieg6rvgfrqyncquyo3vokrxqtxc2noulaayrffrew4vrvtgsazhoy",
+        "verified": false,
+        "operatorAddress": "0x658De92298618e2f1b4153d42c39aE35B3834B21",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x658De92298618e2f1b4153d42c39aE35B3834B21",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x5512e1ad9870838191cfcc1dac5eac4c101a2584dd81d4908293d5f153a43e12",
+      "basescanUrl": "https://basescan.org/token/0x238791D218F14695256283165d939D2cFeD37666",
+      "source": "clanker",
+      "volume24h": 10214.17,
+      "txns24h": 448
+    },
+    {
+      "tokenName": "United States Dividend Program",
+      "tokenSymbol": "USDP",
+      "tokenAddress": "0xcc4cf609C48aEEE22A004410dE57f01BBB78027F",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/Qme6Xvx2sgrhRDePbk7kseKeMFVfmx1bMQbGfXt5SB9H7A",
+      "createdAt": "2026-11-30 05:28:41",
+      "poolId": "0xe73a43009292c190b846a79c4cb3c435e24398b2fe0dff152744546b3007c42a",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/Qme6Xvx2sgrhRDePbk7kseKeMFVfmx1bMQbGfXt5SB9H7A",
+        "verified": false,
+        "operatorAddress": "0x6822E43FAf525Dd39C1390637a1a8e656Df8c242",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x6822E43FAf525Dd39C1390637a1a8e656Df8c242",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xe73a43009292c190b846a79c4cb3c435e24398b2fe0dff152744546b3007c42a",
+      "basescanUrl": "https://basescan.org/token/0xcc4cf609C48aEEE22A004410dE57f01BBB78027F",
+      "source": "clanker",
+      "volume24h": 10235.92,
+      "txns24h": 452
+    },
+    {
+      "tokenName": "United States Water Reserve",
+      "tokenSymbol": "USWR",
+      "tokenAddress": "0x1174585314fc10F1E132751e18dabd70F8298e87",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreibubdmveqo6dqco7fohija3w3yorqlq4z4d7gjm4t2i73nimnt77m",
+      "createdAt": "2026-11-30 05:18:14",
+      "poolId": "0x8e3366253ef95d0ed38a0465abf19c9cd9ca4f6e312fabb9aef9ceab936d5355",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibubdmveqo6dqco7fohija3w3yorqlq4z4d7gjm4t2i73nimnt77m",
+        "verified": false,
+        "operatorAddress": "0x8CeF7B7B3474051f21D5B1558183Cd37E0159b49",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x8CeF7B7B3474051f21D5B1558183Cd37E0159b49",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x8e3366253ef95d0ed38a0465abf19c9cd9ca4f6e312fabb9aef9ceab936d5355",
+      "basescanUrl": "https://basescan.org/token/0x1174585314fc10F1E132751e18dabd70F8298e87",
+      "source": "clanker",
+      "volume24h": 10256.14,
+      "txns24h": 455
+    },
     {
       "tokenName": "US bitcoin reserve",
       "tokenSymbol": "USBR",
@@ -50,8 +274,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xfdb02799eaf7d82c46d5d2b03280c031219ae5980117215bc89d913a92309e39",
       "basescanUrl": "https://basescan.org/token/0x291EdB65F6473E7d07ab21bebeA914fD007A627a",
       "source": "clanker",
-      "volume24h": 32632.05,
-      "txns24h": 571
+      "volume24h": 35775.24,
+      "txns24h": 4286
     },
     {
       "tokenName": "ABR",
@@ -72,8 +296,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x6b051f2cd3be031a87894003537cdb26d314d136f09c4de4c2da8754500ec126",
       "basescanUrl": "https://basescan.org/token/0xDFF44db0B2df2a4726caF277aE9f6904BE4ACF2d",
       "source": "clanker",
-      "volume24h": 12973.03,
-      "txns24h": 174
+      "volume24h": 27193.33,
+      "txns24h": 683
     },
     {
       "tokenName": "Aura Final Boss",
@@ -94,52 +318,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x56e149ae3811dfa76b8867b8c901ce00e9f5d2529d48d625789b2a0628cfdb1f",
       "basescanUrl": "https://basescan.org/token/0xcA37F87f0aE7656068d7Eca99389fbFf5B325668",
       "source": "clanker",
-      "volume24h": 9607.69,
-      "txns24h": 342
-    },
-    {
-      "tokenName": "ABR",
-      "tokenSymbol": "ABR",
-      "tokenAddress": "0xb1b19cb3234e438bb8e6BFf0725fA59a287C969f",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeibnu6lv4jj6b6bm2qidaroyzur2dkav34o6quncuxhzgtin3wy4wi",
-      "createdAt": "2026-11-29 17:08:03",
-      "poolId": "0xc58746476260f5c1246503c6bb917b1054d4408915afb5053fbaabc6ab7ba479",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeibnu6lv4jj6b6bm2qidaroyzur2dkav34o6quncuxhzgtin3wy4wi",
-        "verified": false,
-        "operatorAddress": "0x75283b7a6c215A1FD11350642615dFBbB35E4DC7",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x75283b7a6c215A1FD11350642615dFBbB35E4DC7",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xc58746476260f5c1246503c6bb917b1054d4408915afb5053fbaabc6ab7ba479",
-      "basescanUrl": "https://basescan.org/token/0xb1b19cb3234e438bb8e6BFf0725fA59a287C969f",
-      "source": "clanker",
-      "volume24h": 49923.4,
-      "txns24h": 305
-    },
-    {
-      "tokenName": "ABR",
-      "tokenSymbol": "ABR",
-      "tokenAddress": "0xD2C8C3646295c21c3E9f607e9f516e3CfDbA0B6C",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/QmXcppw3P5YfaePqTVPv2odrCdzJ7Mb7vD4bKgQvbZce3d",
-      "createdAt": "2026-11-29 16:50:52",
-      "poolId": "0xcba6dfc9e613d0328d99db8a9cc478c8271daef946255eecd67bc5e8226545b2",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/QmXcppw3P5YfaePqTVPv2odrCdzJ7Mb7vD4bKgQvbZce3d",
-        "verified": false,
-        "operatorAddress": "0x3F9fd46a3ed237e34e3CeA40a25893d4798896aF",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x3F9fd46a3ed237e34e3CeA40a25893d4798896aF",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xcba6dfc9e613d0328d99db8a9cc478c8271daef946255eecd67bc5e8226545b2",
-      "basescanUrl": "https://basescan.org/token/0xD2C8C3646295c21c3E9f607e9f516e3CfDbA0B6C",
-      "source": "clanker",
-      "volume24h": 49917.9,
-      "txns24h": 303
+      "volume24h": 20170.99,
+      "txns24h": 875
     },
     {
       "tokenName": "Nation al Oi l Tru s t Fund",
@@ -160,8 +340,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x314a7a9b3117f6ea1a8ceddecbcf329add19a0a5f95914c4db1b1be29e77f2cc",
       "basescanUrl": "https://basescan.org/token/0x1345d1079ACf27302A74Cdc9b0705FfE20678fE1",
       "source": "clanker",
-      "volume24h": 27657.86,
-      "txns24h": 743
+      "volume24h": 25978.86,
+      "txns24h": 292
     },
     {
       "tokenName": "United States Asset Reserve",
@@ -182,8 +362,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x7946bbc8699414f76aead26d8df55d318da4cabab180804c03fc0e9ae48bcb58",
       "basescanUrl": "https://basescan.org/token/0x61f3db14A59b971a5Bf31DFF8824FA699CBA7054",
       "source": "clanker",
-      "volume24h": 2872.77,
-      "txns24h": 861
+      "volume24h": 21581.54,
+      "txns24h": 931
     },
     {
       "tokenName": "Pecun",
@@ -204,8 +384,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xbe7ae08af07702539ef906a4d4ab9dd25eca3824f1029ba376d0838fd6d73660",
       "basescanUrl": "https://basescan.org/token/0xF75Bfc31B2dc91DD9b7DFC6818Eb7e74da82cCCC",
       "source": "clanker",
-      "volume24h": 25001.94,
-      "txns24h": 261
+      "volume24h": 12788.76,
+      "txns24h": 149
     },
     {
       "tokenName": "Public American Dividend",
@@ -226,8 +406,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xb8a9aeb02b73a704d992a4f5f4b4b0fc47304f0c0ecbd4d768c945962ff1e28c",
       "basescanUrl": "https://basescan.org/token/0x7A889198dbBe71Df18b8041993B17a0aea86fb07",
       "source": "clanker",
-      "volume24h": 3016.46,
-      "txns24h": 862
+      "volume24h": 13870.96,
+      "txns24h": 973
     },
     {
       "tokenName": "United States Water Reserve",
@@ -241,15 +421,15 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreid4nsizdrann2kcslbiaipnx7a2g74abb7fqtmgpbptdkj46r6hlm",
         "verified": false,
-        "operatorAddress": "0xF8301882F12b52C0d7aeBf1749e7D6694FB5fd7a",
+        "operatorAddress": null,
         "profileUrl": null
       },
-      "feeRecipient": "0xF8301882F12b52C0d7aeBf1749e7D6694FB5fd7a",
+      "feeRecipient": null,
       "dexscreenerUrl": "https://dexscreener.com/base/0x965caa85835ded6962618028f52b353105fafd62a4da80926c4cbad3c545d5b3",
       "basescanUrl": "https://basescan.org/token/0x1427B63009CD44B88f54dCDeb63fd1E00A22fd8E",
       "source": "clanker",
-      "volume24h": 14429.83,
-      "txns24h": 1029
+      "volume24h": 12699.39,
+      "txns24h": 561
     },
     {
       "tokenName": "United Oil Fund - UOF",
@@ -270,52 +450,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x9aaf6d391a710efbc390fa49b3be173db0b7b8469cf32cac77fb022d00daabe1",
       "basescanUrl": "https://basescan.org/token/0x6Ac8B30e6176dfE636ebf02cF5679A72bb48d4F5",
       "source": "clanker",
-      "volume24h": 3014.74,
-      "txns24h": 861
-    },
-    {
-      "tokenName": "National Oil Asset Fund",
-      "tokenSymbol": "NOAF",
-      "tokenAddress": "0xEd9B310fdB1A855A74B8E59773379af131909239",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeiapopd5jbckuhbzmidsnvsgxekoj2ttijm3bx2yv6qbhh53t2ukva",
-      "createdAt": "2026-11-27 09:10:29",
-      "poolId": "0x0ac068a9f40228b95ba9730475e08d4e3ec2e9f01dbca91294d4678a19ceef78",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeiapopd5jbckuhbzmidsnvsgxekoj2ttijm3bx2yv6qbhh53t2ukva",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": null,
-      "dexscreenerUrl": "https://dexscreener.com/base/0x0ac068a9f40228b95ba9730475e08d4e3ec2e9f01dbca91294d4678a19ceef78",
-      "basescanUrl": "https://basescan.org/token/0xEd9B310fdB1A855A74B8E59773379af131909239",
-      "source": "clanker",
-      "volume24h": 23297.42,
-      "txns24h": 306
-    },
-    {
-      "tokenName": "United Bitcoin Reserve",
-      "tokenSymbol": "UBR",
-      "tokenAddress": "0xB3cA3148e37f1eb70EB0F15408eb3E15dCB07c5E",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeifn67mrnxrfgdmngjtag3o6yjg7idqnq5nzhfsrj2gp3z5nhrl5wu",
-      "createdAt": "2026-11-27 08:09:03",
-      "poolId": "0xc03bdb75e83bc3b3d3d746ef753b7870d48bf0fe366d012eac8fc8315d25f8e4",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeifn67mrnxrfgdmngjtag3o6yjg7idqnq5nzhfsrj2gp3z5nhrl5wu",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": null,
-      "dexscreenerUrl": "https://dexscreener.com/base/0xc03bdb75e83bc3b3d3d746ef753b7870d48bf0fe366d012eac8fc8315d25f8e4",
-      "basescanUrl": "https://basescan.org/token/0xB3cA3148e37f1eb70EB0F15408eb3E15dCB07c5E",
-      "source": "clanker",
-      "volume24h": 33439.09,
-      "txns24h": 317
+      "volume24h": 16025.19,
+      "txns24h": 952
     },
     {
       "tokenName": "Fund Dividend Trump",
@@ -336,52 +472,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xf1cf13d9eae40c29c73cfc31c257e21d5c20b80958f55078ef61d7967d3f4f64",
       "basescanUrl": "https://basescan.org/token/0xf26F9b39C46a10640C6c37c2df881A31e1aDE2eF",
       "source": "clanker",
-      "volume24h": 2895.15,
-      "txns24h": 861
-    },
-    {
-      "tokenName": "NPR",
-      "tokenSymbol": "NPR",
-      "tokenAddress": "0x5CE95D5F475D9445c0300FCd0D587De4b31082Ca",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/QmZ697TRj3cHJETiKaRaXiDL4N7cTdo633jkFPhfkddUZ2",
-      "createdAt": "2026-11-26 02:23:58",
-      "poolId": "0x5d6dfb9eed5f36e9ddfb90f94fce7e608eaf80f270f207d19a583625a4bccdd2",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/QmZ697TRj3cHJETiKaRaXiDL4N7cTdo633jkFPhfkddUZ2",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": null,
-      "dexscreenerUrl": "https://dexscreener.com/base/0x5d6dfb9eed5f36e9ddfb90f94fce7e608eaf80f270f207d19a583625a4bccdd2",
-      "basescanUrl": "https://basescan.org/token/0x5CE95D5F475D9445c0300FCd0D587De4b31082Ca",
-      "source": "clanker",
-      "volume24h": 30653.11,
-      "txns24h": 410
-    },
-    {
-      "tokenName": "United Oil Dividend Fund",
-      "tokenSymbol": "U0DF",
-      "tokenAddress": "0xC0d5b8e1e6d3c96b6913A3b43F5E3ccb98a03938",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreihduezyimqlsozxervh2lnv2guk7246fuzuzzgsw4ialpy5puc3ea",
-      "createdAt": "2026-11-25 15:19:52",
-      "poolId": "0x5dcd8427234d35c6cdc6ac375cf15a0cfa1f12143e5ecc33ee19ffdc2fadd43a",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreihduezyimqlsozxervh2lnv2guk7246fuzuzzgsw4ialpy5puc3ea",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": null,
-      "dexscreenerUrl": "https://dexscreener.com/base/0x5dcd8427234d35c6cdc6ac375cf15a0cfa1f12143e5ecc33ee19ffdc2fadd43a",
-      "basescanUrl": "https://basescan.org/token/0xC0d5b8e1e6d3c96b6913A3b43F5E3ccb98a03938",
-      "source": "clanker",
-      "volume24h": 21023.67,
-      "txns24h": 306
+      "volume24h": 16161.23,
+      "txns24h": 979
     },
     {
       "tokenName": "GODF",
@@ -402,8 +494,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xb0da70aaab3a2287ba355333658b33e5986cfc0adaa79f8bc44de63a7966c443",
       "basescanUrl": "https://basescan.org/token/0xAFDc39Bd54Fe8c7a8f71df6f5232AA019847BfC2",
       "source": "clanker",
-      "volume24h": 2921.25,
-      "txns24h": 859
+      "volume24h": 19127.38,
+      "txns24h": 1027
     },
     {
       "tokenName": "GOTF",
@@ -424,8 +516,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x889c9d7bdc5c78af966164ce1977b470809025c6baf36e65a70e5d37b649bf6b",
       "basescanUrl": "https://basescan.org/token/0x6E532BE6f237eBB9a975EE8a518c80Ca2Da62212",
       "source": "clanker",
-      "volume24h": 43697.47,
-      "txns24h": 686
+      "volume24h": 42200.61,
+      "txns24h": 237
     },
     {
       "tokenName": "Aura Final Boss",
@@ -446,8 +538,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x73580e1b6f328e18d27b2fab3b903618196d353ee81ca0990a08d724a9bec8c3",
       "basescanUrl": "https://basescan.org/token/0x74b48de489e0b1CC9F6A7C8628FCeE6f84327a9e",
       "source": "clanker",
-      "volume24h": 18921.73,
-      "txns24h": 669
+      "volume24h": 17428.77,
+      "txns24h": 216
     },
     {
       "tokenName": "Revvy",
@@ -468,8 +560,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xeabeac2e1264cda3e8bdca532a415c69a6d7c67225aabf270ee17a9b9282a78e",
       "basescanUrl": "https://basescan.org/token/0x3441e8fCdD380c4e7F5C7F55CCd599B2a2afCcCC",
       "source": "clanker",
-      "volume24h": 22679.94,
-      "txns24h": 298
+      "volume24h": 29280.510000000002,
+      "txns24h": 400
     }
   ]
 }
