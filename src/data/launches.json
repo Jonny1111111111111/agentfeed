@@ -5,8 +5,74 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 268,
+  "count": 271,
   "items": [
+    {
+      "tokenName": "Blink Market",
+      "tokenSymbol": "BLINK",
+      "tokenAddress": "0x76Fc3A9D0dCbdd37d0A50cfaD87F86DaF06DCcCC",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/QmaacSkLeAXjrtE7d89GU2BqnWySrtMAL4U4MBDAF2ry98",
+      "createdAt": "2026-12-06 17:54:57",
+      "poolId": "0xddd22ae6f16c6968daa561c63192b65cdf6ae7d58e9d838bb1db24576adab401",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/QmaacSkLeAXjrtE7d89GU2BqnWySrtMAL4U4MBDAF2ry98",
+        "verified": false,
+        "operatorAddress": "0xDE4DCfCa310B6A7ADE321b6981363e2d7e0323D9",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xDE4DCfCa310B6A7ADE321b6981363e2d7e0323D9",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xddd22ae6f16c6968daa561c63192b65cdf6ae7d58e9d838bb1db24576adab401",
+      "basescanUrl": "https://basescan.org/token/0x76Fc3A9D0dCbdd37d0A50cfaD87F86DaF06DCcCC",
+      "source": "clanker",
+      "volume24h": 12104.76,
+      "txns24h": 142
+    },
+    {
+      "tokenName": "ABR",
+      "tokenSymbol": "A B R",
+      "tokenAddress": "0x7e2aD9E2b5296F8d3E13AB9a49065745DB142692",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeihfbxbhnwrvozv72oc6xdurtjexkjfhim7nimzqccbg4bampbc6ei",
+      "createdAt": "2026-12-06 16:09:12",
+      "poolId": "0xa8edeff58c6e5913d4362332d98e31729e47b0c552d1108211799739b0c4f8d9",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeihfbxbhnwrvozv72oc6xdurtjexkjfhim7nimzqccbg4bampbc6ei",
+        "verified": false,
+        "operatorAddress": "0xe0f7c059fE55A15c49d8F609317d68211a88B925",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xe0f7c059fE55A15c49d8F609317d68211a88B925",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xa8edeff58c6e5913d4362332d98e31729e47b0c552d1108211799739b0c4f8d9",
+      "basescanUrl": "https://basescan.org/token/0x7e2aD9E2b5296F8d3E13AB9a49065745DB142692",
+      "source": "clanker",
+      "volume24h": 176960.71,
+      "txns24h": 280
+    },
+    {
+      "tokenName": "UBF",
+      "tokenSymbol": "UBF",
+      "tokenAddress": "0x8880345721E242C82b12218fd9BBFC682254738E",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/QmVdw9WbKWZzdRUkUNyfUD7TpMCnBLstNCGKQo3mEjoy3o",
+      "createdAt": "2026-12-06 14:49:24",
+      "poolId": "0x67eade84a42eea301957465ec2bc92d484a961277f18ef333c4a319f2cc273c4",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/QmVdw9WbKWZzdRUkUNyfUD7TpMCnBLstNCGKQo3mEjoy3o",
+        "verified": false,
+        "operatorAddress": "0xce71EA4556724E838b3e3B51dAD38E253622a6Fc",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xce71EA4556724E838b3e3B51dAD38E253622a6Fc",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x67eade84a42eea301957465ec2bc92d484a961277f18ef333c4a319f2cc273c4",
+      "basescanUrl": "https://basescan.org/token/0x8880345721E242C82b12218fd9BBFC682254738E",
+      "source": "clanker",
+      "volume24h": 16630.94,
+      "txns24h": 325
+    },
     {
       "tokenName": "clankblox",
       "tokenSymbol": "CLANKBLOX",
@@ -437,7 +503,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreigpzg6vtbq4iwzk7gfyderc342pp5kelo7w3pacnhjdypcptwyxfu",
         "verified": false,
-        "operatorAddress": "0xf6D9bD62469e8C2fC0071F4684dfCca78B6f72B1",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xf6D9bD62469e8C2fC0071F4684dfCca78B6f72B1",
@@ -459,7 +525,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreihe7kulzfeysaizorjxlftvyjjlk35oisue37vx77otvddt5lv5qu",
         "verified": false,
-        "operatorAddress": "0xEBCE3aC8eA2a5402d0999d2C2da2e14F279Ffc73",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xEBCE3aC8eA2a5402d0999d2C2da2e14F279Ffc73",
@@ -481,7 +547,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeibcicq6p24btv4qoxmr4nmjzq6thhfukvhnswujtz6ar4kgtvhch4",
         "verified": false,
-        "operatorAddress": "0x76f014Fa610b193B22c85A77Ce0e060d175258c7",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x76f014Fa610b193B22c85A77Ce0e060d175258c7",
@@ -503,7 +569,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeiglkpdd3bbxswa7rylysqj2yt6yp52zpzopf3zxg2dx2bautngiue",
         "verified": false,
-        "operatorAddress": "0x697A519d88aca589293ae192358E4465f696F387",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x697A519d88aca589293ae192358E4465f696F387",
