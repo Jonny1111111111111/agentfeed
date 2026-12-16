@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 257,
+  "count": 256,
   "items": [
+    {
+      "tokenName": "Grid Compute",
+      "tokenSymbol": "GRID",
+      "tokenAddress": "0x49FD472E93BfD8308971a66abEe33EeF7F5AcccC",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreibnavwd6g7g6qk54j7bohxng6p56hulhzy6hcqiqk2s5a33uuttum",
+      "createdAt": "2026-12-16 21:33:10",
+      "poolId": "0xa7f5fe73f9e3e106589725da552609604d7986623093b231897f673cead8d27e",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibnavwd6g7g6qk54j7bohxng6p56hulhzy6hcqiqk2s5a33uuttum",
+        "verified": false,
+        "operatorAddress": "0x5a1B25835855be9366383056b17011Ff022bEAd5",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x5a1B25835855be9366383056b17011Ff022bEAd5",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xa7f5fe73f9e3e106589725da552609604d7986623093b231897f673cead8d27e",
+      "basescanUrl": "https://basescan.org/token/0x49FD472E93BfD8308971a66abEe33EeF7F5AcccC",
+      "source": "clanker",
+      "volume24h": 7053.11,
+      "txns24h": 109
+    },
     {
       "tokenName": "Cubey",
       "tokenSymbol": "CUBEY",
@@ -118,28 +140,6 @@
       "txns24h": 377
     },
     {
-      "tokenName": "Cubey",
-      "tokenSymbol": "CUBEY",
-      "tokenAddress": "0x99B102229Acb2fBcBdCF7849c05D3958731DccCc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreib4kf56bh5jlyprgvm6etz7si25g26oiqgapuvaruow3vpvwtkc7y",
-      "createdAt": "2026-12-15 22:51:29",
-      "poolId": "0x95dfb5e4d8ff180d2f10dd0cb340c2a9a2cd1b6b2658d32ee055a2a4d8822727",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreib4kf56bh5jlyprgvm6etz7si25g26oiqgapuvaruow3vpvwtkc7y",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0xa561e241C87849B9aE9574c65Fc54563752fC4cB",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x95dfb5e4d8ff180d2f10dd0cb340c2a9a2cd1b6b2658d32ee055a2a4d8822727",
-      "basescanUrl": "https://basescan.org/token/0x99B102229Acb2fBcBdCF7849c05D3958731DccCc",
-      "source": "clanker",
-      "volume24h": 9667.91,
-      "txns24h": 132
-    },
-    {
       "tokenName": "NBR",
       "tokenSymbol": "NBR",
       "tokenAddress": "0x5CA483d5142fBd287C0509dD57f9E835902AE63A",
@@ -204,28 +204,6 @@
       "source": "clanker",
       "volume24h": 15444.59,
       "txns24h": 2541
-    },
-    {
-      "tokenName": "Cookr",
-      "tokenSymbol": "COOKR",
-      "tokenAddress": "0xaBDC59e1305E4E6d37D189005eAA10a93f39cCCC",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreifacvm4572bv4w3ozn7g2cod2n5g3pqcphj5nu5wbqixn4xblyuum",
-      "createdAt": "2026-12-14 15:14:12",
-      "poolId": "0xda951b819714192e257a91baf55eeeedd3a04862e024b3ee2050a7fcda14b695",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreifacvm4572bv4w3ozn7g2cod2n5g3pqcphj5nu5wbqixn4xblyuum",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x59Dfb36615dFC2CE237c7eBDc2D84fBBF2a9D98D",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xda951b819714192e257a91baf55eeeedd3a04862e024b3ee2050a7fcda14b695",
-      "basescanUrl": "https://basescan.org/token/0xaBDC59e1305E4E6d37D189005eAA10a93f39cCCC",
-      "source": "clanker",
-      "volume24h": 123505.68,
-      "txns24h": 1533
     },
     {
       "tokenName": "United States Oil Ventures",
