@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 266,
+  "count": 252,
   "items": [
+    {
+      "tokenName": "Cubey",
+      "tokenSymbol": "CUBEY",
+      "tokenAddress": "0x99B102229Acb2fBcBdCF7849c05D3958731DccCc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreib4kf56bh5jlyprgvm6etz7si25g26oiqgapuvaruow3vpvwtkc7y",
+      "createdAt": "2026-12-15 22:51:29",
+      "poolId": "0x95dfb5e4d8ff180d2f10dd0cb340c2a9a2cd1b6b2658d32ee055a2a4d8822727",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreib4kf56bh5jlyprgvm6etz7si25g26oiqgapuvaruow3vpvwtkc7y",
+        "verified": false,
+        "operatorAddress": "0xa561e241C87849B9aE9574c65Fc54563752fC4cB",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xa561e241C87849B9aE9574c65Fc54563752fC4cB",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x95dfb5e4d8ff180d2f10dd0cb340c2a9a2cd1b6b2658d32ee055a2a4d8822727",
+      "basescanUrl": "https://basescan.org/token/0x99B102229Acb2fBcBdCF7849c05D3958731DccCc",
+      "source": "clanker",
+      "volume24h": 9667.91,
+      "txns24h": 132
+    },
     {
       "tokenName": "NBR",
       "tokenSymbol": "NBR",
@@ -19,7 +41,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeido2tonzjhdp2ntqqrqzmyeo75akxwxwqf7f6zx22iqkb6dmu2454",
         "verified": false,
-        "operatorAddress": "0xC783Cb16a6dB74F395533119fc3419F8E71a5842",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xC783Cb16a6dB74F395533119fc3419F8E71a5842",
@@ -41,7 +63,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/QmQnzLXkrZ9FfEjrs5VA4oJKmahyVtc7t1VCr49DF1p6sJ",
         "verified": false,
-        "operatorAddress": "0x43ed3183dF450DA7f5b57d09a5BDCA5A593fcc27",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x43ed3183dF450DA7f5b57d09a5BDCA5A593fcc27",
@@ -63,7 +85,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/QmddmivZwSYnhpxxmZL7A254wy1Jv7UoNVT6DBgNGxTnXr",
         "verified": false,
-        "operatorAddress": "0xdD7d19728A74Edbf85fe2e16Be55c900146FF4eF",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xdD7d19728A74Edbf85fe2e16Be55c900146FF4eF",
@@ -72,72 +94,6 @@
       "source": "clanker",
       "volume24h": 15444.59,
       "txns24h": 2541
-    },
-    {
-      "tokenName": "TestP1",
-      "tokenSymbol": "TP1",
-      "tokenAddress": "0x78111113dfE8A617dB1B4Ca63b323D793e04Cccc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiho4unetejjnwr6agumgckiqagpqamxx6ixqxfjrivlzg2uqdav4e",
-      "createdAt": "2026-12-14 22:10:24",
-      "poolId": "0xe89c4d4661945f029fb0761cf5800a2488eb14efe7c02edb49e8ebc124807979",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiho4unetejjnwr6agumgckiqagpqamxx6ixqxfjrivlzg2uqdav4e",
-        "verified": false,
-        "operatorAddress": "0x0058f4912DE1527022B2f2FC40684bCDA8ae91cb",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x0058f4912DE1527022B2f2FC40684bCDA8ae91cb",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xe89c4d4661945f029fb0761cf5800a2488eb14efe7c02edb49e8ebc124807979",
-      "basescanUrl": "https://basescan.org/token/0x78111113dfE8A617dB1B4Ca63b323D793e04Cccc",
-      "source": "clanker",
-      "volume24h": 10274.17,
-      "txns24h": 115
-    },
-    {
-      "tokenName": "clanktoshi",
-      "tokenSymbol": "CLANKTOSHI",
-      "tokenAddress": "0x89d2A8cBf04e3bBC90048916094fB3C173b1CcCc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiaqrd6b5cunsi56p4pmxbok5n5n6jatio5uh7hxo2zhcqtzrxi3kq",
-      "createdAt": "2026-12-14 18:37:17",
-      "poolId": "0x01887134c47ea28437dd51903cfc848d49250b2d76b6d729b3afc7c349c28247",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiaqrd6b5cunsi56p4pmxbok5n5n6jatio5uh7hxo2zhcqtzrxi3kq",
-        "verified": false,
-        "operatorAddress": "0xe2b03c5e7fA25927F92e27A9331e7DaF5b72C029",
-        "profileUrl": null
-      },
-      "feeRecipient": "0xe2b03c5e7fA25927F92e27A9331e7DaF5b72C029",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x01887134c47ea28437dd51903cfc848d49250b2d76b6d729b3afc7c349c28247",
-      "basescanUrl": "https://basescan.org/token/0x89d2A8cBf04e3bBC90048916094fB3C173b1CcCc",
-      "source": "clanker",
-      "volume24h": 8571.69,
-      "txns24h": 121
-    },
-    {
-      "tokenName": "Clank",
-      "tokenSymbol": "Clank",
-      "tokenAddress": "0x34E74f7F2D1E1BD8e4c02Cef3847C7267A36CccC",
-      "imageUrl": null,
-      "createdAt": "2026-12-14 16:56:51",
-      "poolId": "0x93ce081d2e5f1f8136ff094cf578464003578d7366af4dd813a60b388ecb6741",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": null,
-        "verified": false,
-        "operatorAddress": "0x5555d4F4b90c861078BDF1D9F25D1Ce4AeA4De42",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x5555d4F4b90c861078BDF1D9F25D1Ce4AeA4De42",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x93ce081d2e5f1f8136ff094cf578464003578d7366af4dd813a60b388ecb6741",
-      "basescanUrl": "https://basescan.org/token/0x34E74f7F2D1E1BD8e4c02Cef3847C7267A36CccC",
-      "source": "clanker",
-      "volume24h": 38983.780000000006,
-      "txns24h": 226
     },
     {
       "tokenName": "Cookr",
@@ -151,7 +107,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreifacvm4572bv4w3ozn7g2cod2n5g3pqcphj5nu5wbqixn4xblyuum",
         "verified": false,
-        "operatorAddress": "0x59Dfb36615dFC2CE237c7eBDc2D84fBBF2a9D98D",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x59Dfb36615dFC2CE237c7eBDc2D84fBBF2a9D98D",
@@ -160,50 +116,6 @@
       "source": "clanker",
       "volume24h": 123505.68,
       "txns24h": 1533
-    },
-    {
-      "tokenName": "ClankChat",
-      "tokenSymbol": "CLANKCHAT",
-      "tokenAddress": "0xAb10704c0c5fA9fd30F38EA5144e15f024BaCccC",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreib5h4rbwno6t3p3omrknbhy7ehdew7si6xy356zzddod7dzoihto4",
-      "createdAt": "2026-12-14 14:34:26",
-      "poolId": "0xfcda73e6fd2f9aa7b999f729634cd34c6815b8960c0c91fb52cb9baaf8068100",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreib5h4rbwno6t3p3omrknbhy7ehdew7si6xy356zzddod7dzoihto4",
-        "verified": false,
-        "operatorAddress": "0x9047Fc811FF13cF87efba220cF72c6554E59fcFa",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x9047Fc811FF13cF87efba220cF72c6554E59fcFa",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xfcda73e6fd2f9aa7b999f729634cd34c6815b8960c0c91fb52cb9baaf8068100",
-      "basescanUrl": "https://basescan.org/token/0xAb10704c0c5fA9fd30F38EA5144e15f024BaCccC",
-      "source": "clanker",
-      "volume24h": 36020.27,
-      "txns24h": 433
-    },
-    {
-      "tokenName": "cranked",
-      "tokenSymbol": "CRANK",
-      "tokenAddress": "0x4C6FEe418611E5D61a65255B308aaB9e5a25cccC",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreigtezsumpzcdgyiyzcrmsfxol35k6scixkjd7zo5yl5v5lh4zwksy",
-      "createdAt": "2026-12-14 14:07:22",
-      "poolId": "0x243e363941f67f70d60daf0d4c9c7ca788ab4e634a58c028a5ce97af7617c89d",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreigtezsumpzcdgyiyzcrmsfxol35k6scixkjd7zo5yl5v5lh4zwksy",
-        "verified": false,
-        "operatorAddress": "0xF4E991fD682E2Eb3b69E467241ee742F471912F6",
-        "profileUrl": null
-      },
-      "feeRecipient": "0xF4E991fD682E2Eb3b69E467241ee742F471912F6",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x243e363941f67f70d60daf0d4c9c7ca788ab4e634a58c028a5ce97af7617c89d",
-      "basescanUrl": "https://basescan.org/token/0x4C6FEe418611E5D61a65255B308aaB9e5a25cccC",
-      "source": "clanker",
-      "volume24h": 43567.56,
-      "txns24h": 558
     },
     {
       "tokenName": "United States Oil Ventures",
@@ -217,7 +129,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/QmUwGwx15nhT6tscCtyvZHHRMNtfASJrARg3SnhdL9YCJJ",
         "verified": false,
-        "operatorAddress": "0x7Faea9fAe0E67846926460d2b8b069e08Ae86BA6",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x7Faea9fAe0E67846926460d2b8b069e08Ae86BA6",
@@ -239,7 +151,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeiapsybmqwge7goykjjx7d5popvhut467yxa4m4c3imbkqvq4vlwzy",
         "verified": false,
-        "operatorAddress": "0xd3F0eC86554C09713B8266D7CaB60E93997C549c",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xd3F0eC86554C09713B8266D7CaB60E93997C549c",
@@ -261,7 +173,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreicrnfvkexky2qmwmf7ohvigp72s75ne7zvee5kmmukdlwwmv4zeyy",
         "verified": false,
-        "operatorAddress": "0x4272EEB8195cD9aAbDBe6936FE0948DF0D9e14C4",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x4272EEB8195cD9aAbDBe6936FE0948DF0D9e14C4",
@@ -283,7 +195,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibb6yevrtxwbnx5rpq4fzocjg2lnqdxqgt2qfrb5bv6bx5y6vbn2i",
         "verified": false,
-        "operatorAddress": "0xbd9155dEf4Bd9405c1EA147cEb5141c1Ab9F9A09",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xbd9155dEf4Bd9405c1EA147cEb5141c1Ab9F9A09",
@@ -305,7 +217,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibed4tf7yv4gpqehsxklmgkhyusm2oqbrg5lrstbupozfybqrdyhe",
         "verified": false,
-        "operatorAddress": "0xEf8568f3731da9b04c35C6E98D2F9D88c71Aa9bA",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xEf8568f3731da9b04c35C6E98D2F9D88c71Aa9bA",
@@ -382,28 +294,6 @@
       "txns24h": 621
     },
     {
-      "tokenName": "NBR",
-      "tokenSymbol": "NBR",
-      "tokenAddress": "0xA18aA32400a47b9a610923af8fAE9f04019743B1",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeiccihpcbju45ziu363co6gzgvts6bvgle3vvcqzl4svkjfap32vje",
-      "createdAt": "2026-12-13 02:26:01",
-      "poolId": "0xCC2a00c66f2aDBE816D05e73CDe01157Ec5D9491",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeiccihpcbju45ziu363co6gzgvts6bvgle3vvcqzl4svkjfap32vje",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x20062b122DbE1E64E88cd6d33aB7Cb2c08Ef51c3",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xcc2a00c66f2adbe816d05e73cde01157ec5d9491",
-      "basescanUrl": "https://basescan.org/token/0xA18aA32400a47b9a610923af8fAE9f04019743B1",
-      "source": "clanker",
-      "volume24h": 14062.1,
-      "txns24h": 440
-    },
-    {
       "tokenName": "USAR",
       "tokenSymbol": "USAR",
       "tokenAddress": "0xaD7b771161cb53d1287d1d9a697A39D12E984d97",
@@ -446,50 +336,6 @@
       "source": "clanker",
       "volume24h": 1648.61,
       "txns24h": 716
-    },
-    {
-      "tokenName": "NBR",
-      "tokenSymbol": "NBR",
-      "tokenAddress": "0x2C9904F74495f409355d299e8CA59Ce596df35f1",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeihchiuoefgdozckgvbjfzqlfd3hki6dzcionbzbelr47fjqpnibay",
-      "createdAt": "2026-12-12 12:35:58",
-      "poolId": "0x76794e75d6968f3bc86ca9d9140dedbe4b0d909c7941204f69f7d2d4ad386b5a",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeihchiuoefgdozckgvbjfzqlfd3hki6dzcionbzbelr47fjqpnibay",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0xFE6F7479a9e6eC4dEa3AB3777F374C46370d8790",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x76794e75d6968f3bc86ca9d9140dedbe4b0d909c7941204f69f7d2d4ad386b5a",
-      "basescanUrl": "https://basescan.org/token/0x2C9904F74495f409355d299e8CA59Ce596df35f1",
-      "source": "clanker",
-      "volume24h": 116052.34,
-      "txns24h": 556
-    },
-    {
-      "tokenName": "ABR",
-      "tokenSymbol": "ABR",
-      "tokenAddress": "0x8Cb7ed7aCc61A10889e5098B5A7c4CEC9EDBE768",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeibnu6lv4jj6b6bm2qidaroyzur2dkav34o6quncuxhzgtin3wy4wi",
-      "createdAt": "2026-12-12 12:34:47",
-      "poolId": "0xd7e8046d2c2e42eb811c6dbd79a9ad40db51d738476e65932bf58c6999664d4a",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeibnu6lv4jj6b6bm2qidaroyzur2dkav34o6quncuxhzgtin3wy4wi",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x0c7dDe0554Ed3C9Db1F84F0C0bc8dD2D2E6c1721",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xd7e8046d2c2e42eb811c6dbd79a9ad40db51d738476e65932bf58c6999664d4a",
-      "basescanUrl": "https://basescan.org/token/0x8Cb7ed7aCc61A10889e5098B5A7c4CEC9EDBE768",
-      "source": "clanker",
-      "volume24h": 82157.28,
-      "txns24h": 551
     },
     {
       "tokenName": "Nation al Oi l Tru s t Fund",
@@ -602,28 +448,6 @@
       "txns24h": 128
     },
     {
-      "tokenName": "ACR🔥",
-      "tokenSymbol": "ACR",
-      "tokenAddress": "0x6ae2d72F4b449D9efDCDCa9430801CE7a69573cd",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiaestb4iwcyfwshgoskp6vxap5unqrstyqc7kik3fvuo2j37rxb2m",
-      "createdAt": "2026-12-10 02:56:10",
-      "poolId": "0x41ba2eda3b8b97a61b8191a25d10f35566ae0dd88abd091aaa5a8efdfb45e5a4",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiaestb4iwcyfwshgoskp6vxap5unqrstyqc7kik3fvuo2j37rxb2m",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x0965482F44A8eFdb00EF049C480E43958A1C66a6",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x41ba2eda3b8b97a61b8191a25d10f35566ae0dd88abd091aaa5a8efdfb45e5a4",
-      "basescanUrl": "https://basescan.org/token/0x6ae2d72F4b449D9efDCDCa9430801CE7a69573cd",
-      "source": "clanker",
-      "volume24h": 49409.82,
-      "txns24h": 682
-    },
-    {
       "tokenName": "NOAF",
       "tokenSymbol": "NOAF",
       "tokenAddress": "0x1c94412CA7B716e5F79e423e83828f1B8ed9e725",
@@ -646,28 +470,6 @@
       "txns24h": 683
     },
     {
-      "tokenName": "WBR🔥",
-      "tokenSymbol": "WRB",
-      "tokenAddress": "0x4634f6295125e875b3A6C4974c78E8bA2FAf8fDc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeihbgr7eiu6oqrn4gnwef2yvxo3pfan5exxv3zqef2wwd6hdhx4q4a",
-      "createdAt": "2026-12-10 01:06:44",
-      "poolId": "0x31c03de2b64f5dbfcbcde227139be7024ea7c3ecc4a5ca1f926b950f62803880",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeihbgr7eiu6oqrn4gnwef2yvxo3pfan5exxv3zqef2wwd6hdhx4q4a",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x57ECA3e786d7587750aB2C3A0AE9f7e2D771cDe1",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x31c03de2b64f5dbfcbcde227139be7024ea7c3ecc4a5ca1f926b950f62803880",
-      "basescanUrl": "https://basescan.org/token/0x4634f6295125e875b3A6C4974c78E8bA2FAf8fDc",
-      "source": "clanker",
-      "volume24h": 19102.37,
-      "txns24h": 748
-    },
-    {
       "tokenName": "UBF",
       "tokenSymbol": "UBF",
       "tokenAddress": "0x7dB921Eca6C0729e6253B9cb62E655e77e95b7dc",
@@ -688,116 +490,6 @@
       "source": "clanker",
       "volume24h": 117329.16,
       "txns24h": 372
-    },
-    {
-      "tokenName": "SOSF 🔥",
-      "tokenSymbol": "SOS F",
-      "tokenAddress": "0xcfdf6C6A06Ee6c69E14b12C3b28cEDb4DcBC74FF",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreihe7kulzfeysaizorjxlftvyjjlk35oisue37vx77otvddt5lv5qu",
-      "createdAt": "2026-12-09 16:04:44",
-      "poolId": "0xd8701481381e8eabc250b6d330d6e24e15e3ae770734ddbc05ae24c05d530d80",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreihe7kulzfeysaizorjxlftvyjjlk35oisue37vx77otvddt5lv5qu",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x3b0FE30d5eE6aEd52B335cF6E5Eab56a517307A5",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xd8701481381e8eabc250b6d330d6e24e15e3ae770734ddbc05ae24c05d530d80",
-      "basescanUrl": "https://basescan.org/token/0xcfdf6C6A06Ee6c69E14b12C3b28cEDb4DcBC74FF",
-      "source": "clanker",
-      "volume24h": 13290.11,
-      "txns24h": 361
-    },
-    {
-      "tokenName": "United States Oil Dividend",
-      "tokenSymbol": "USOD",
-      "tokenAddress": "0xd5157137D605E138A9FB1ac0731627c4E03E3578",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/Qme7HTM3UmX6SiCUMhHHo3us4TsM3VqiXUPEmJT8TWg1XL",
-      "createdAt": "2026-12-09 16:00:19",
-      "poolId": "0xdedc881ee1a237f171cd2457704c4604e0e683cc570a67da8076f81727d6657d",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/Qme7HTM3UmX6SiCUMhHHo3us4TsM3VqiXUPEmJT8TWg1XL",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0xa154fBB5c270F1E6AaB2A294Ab690509c39697E2",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xdedc881ee1a237f171cd2457704c4604e0e683cc570a67da8076f81727d6657d",
-      "basescanUrl": "https://basescan.org/token/0xd5157137D605E138A9FB1ac0731627c4E03E3578",
-      "source": "clanker",
-      "volume24h": 18064.25,
-      "txns24h": 366
-    },
-    {
-      "tokenName": "Federal Oil Dividend Fund",
-      "tokenSymbol": "FODF",
-      "tokenAddress": "0x73f8A5d249b4A5C3c8B6ef59507B768d71694E37",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreihlwvwpxicmodriszpqxnps2vm4ve3oojdge4lnwnbzmu65dmum5i",
-      "createdAt": "2026-12-09 07:03:01",
-      "poolId": "0x7b0606f524f429e07e7a701f1fc0c6b8677f8f5c0a516d51f00f032f1f69a8bf",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreihlwvwpxicmodriszpqxnps2vm4ve3oojdge4lnwnbzmu65dmum5i",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x5C93851C39D76F25a9BDF5cd52dF4Cd4e71F0e12",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x7b0606f524f429e07e7a701f1fc0c6b8677f8f5c0a516d51f00f032f1f69a8bf",
-      "basescanUrl": "https://basescan.org/token/0x73f8A5d249b4A5C3c8B6ef59507B768d71694E37",
-      "source": "clanker",
-      "volume24h": 33282.93,
-      "txns24h": 682
-    },
-    {
-      "tokenName": "United States Power Reserve",
-      "tokenSymbol": "USPR",
-      "tokenAddress": "0xCEa6E2a1e42f8a867FD56161A7DbFcFbEdE95315",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeidqezct3jknle5e6y7cpl7yjqvqx6xnrb5zz6gusfceyo5cue3xuu",
-      "createdAt": "2026-12-08 15:04:42",
-      "poolId": "0x01d9a6d98db49281D0202671EFD2a38d0acEe82D",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeidqezct3jknle5e6y7cpl7yjqvqx6xnrb5zz6gusfceyo5cue3xuu",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0xDC863521DB2D630C2eb95256713bB63e8C949d6c",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x01d9a6d98db49281d0202671efd2a38d0acee82d",
-      "basescanUrl": "https://basescan.org/token/0xCEa6E2a1e42f8a867FD56161A7DbFcFbEdE95315",
-      "source": "clanker",
-      "volume24h": 4164.66,
-      "txns24h": 1866
-    },
-    {
-      "tokenName": "Iranian Rial",
-      "tokenSymbol": "IRR",
-      "tokenAddress": "0x5c1b94642986fE8BBb4359f771DdD1bfA36af256",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiegtvn3z6tlakntr2eoa32ajrap7k37b5r6y7ixqjhuiwr3odl5le",
-      "createdAt": "2026-12-04 11:01:23",
-      "poolId": "0xd9D4545138642b5587e2aaC63E1b655AeCEeA87e",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiegtvn3z6tlakntr2eoa32ajrap7k37b5r6y7ixqjhuiwr3odl5le",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x1e0BCA516FEBA56dbBE198Df4b5C24b60057d67a",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xd9d4545138642b5587e2aac63e1b655aeceea87e",
-      "basescanUrl": "https://basescan.org/token/0x5c1b94642986fE8BBb4359f771DdD1bfA36af256",
-      "source": "clanker",
-      "volume24h": 2481.79,
-      "txns24h": 2720
     },
     {
       "tokenName": "Gang",
