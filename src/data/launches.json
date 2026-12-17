@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 256,
+  "count": 257,
   "items": [
+    {
+      "tokenName": "Ticker Kombat",
+      "tokenSymbol": "TKOMBAT",
+      "tokenAddress": "0xC94e0252786e0C97FcE9977951EB84944d71cccC",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreicavvb6ioq65am7sa4s7pqnphnedcnzalromnnhq4epoluoqfugji",
+      "createdAt": "2026-12-17 01:17:09",
+      "poolId": "0xdda87883b60c41884f64a40ae330af439c43f66b987a45096cb8a1327eb6e293",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreicavvb6ioq65am7sa4s7pqnphnedcnzalromnnhq4epoluoqfugji",
+        "verified": false,
+        "operatorAddress": "0x5C5e880b69D58f4132c2a61370882Dd5D9D3736c",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x5C5e880b69D58f4132c2a61370882Dd5D9D3736c",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xdda87883b60c41884f64a40ae330af439c43f66b987a45096cb8a1327eb6e293",
+      "basescanUrl": "https://basescan.org/token/0xC94e0252786e0C97FcE9977951EB84944d71cccC",
+      "source": "clanker",
+      "volume24h": 25067.21,
+      "txns24h": 319
+    },
     {
       "tokenName": "Grid Compute",
       "tokenSymbol": "GRID",
