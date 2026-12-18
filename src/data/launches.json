@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 262,
+  "count": 260,
   "items": [
+    {
+      "tokenName": "Clanker Wrapped",
+      "tokenSymbol": "WRAPPED",
+      "tokenAddress": "0xc4E92e620e68730E29E0F331F4038D68C663CCCc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreifaszfni4bjrjqk3vtexedgrhdlvstygm264szdjdp2bel6lf6onq",
+      "createdAt": "2026-12-18 17:49:54",
+      "poolId": "0x9dcbc59cb04996769a6ba320e8fc2b7514eb6ebdd338d95a7d2b72fb0121b0a1",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreifaszfni4bjrjqk3vtexedgrhdlvstygm264szdjdp2bel6lf6onq",
+        "verified": false,
+        "operatorAddress": "0x4D1FD46F87449Ffe235e3fce21DF8A9bF8BD9206",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x4D1FD46F87449Ffe235e3fce21DF8A9bF8BD9206",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x9dcbc59cb04996769a6ba320e8fc2b7514eb6ebdd338d95a7d2b72fb0121b0a1",
+      "basescanUrl": "https://basescan.org/token/0xc4E92e620e68730E29E0F331F4038D68C663CCCc",
+      "source": "clanker",
+      "volume24h": 135148.50999999998,
+      "txns24h": 1596
+    },
     {
       "tokenName": "BrainRot AI",
       "tokenSymbol": "ROT",
@@ -140,50 +162,6 @@
       "txns24h": 119
     },
     {
-      "tokenName": "Machine Arena",
-      "tokenSymbol": "ARENA",
-      "tokenAddress": "0xd4e3cb2Cb6c74fA8A2FdD0D8AeEe2d09161cCcCc",
-      "imageUrl": null,
-      "createdAt": "2026-12-17 18:04:20",
-      "poolId": "0xa400a6d29058801ca1f1578a9d965393c0a76bf59805408829d1c2481f0b8580",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": null,
-        "verified": false,
-        "operatorAddress": "0x967A27d6Ba7C6343FF5AD8d865DbC5B72346dcD4",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x967A27d6Ba7C6343FF5AD8d865DbC5B72346dcD4",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xa400a6d29058801ca1f1578a9d965393c0a76bf59805408829d1c2481f0b8580",
-      "basescanUrl": "https://basescan.org/token/0xd4e3cb2Cb6c74fA8A2FdD0D8AeEe2d09161cCcCc",
-      "source": "clanker",
-      "volume24h": 9956.69,
-      "txns24h": 122
-    },
-    {
-      "tokenName": "Crimepad",
-      "tokenSymbol": "CRIME",
-      "tokenAddress": "0xE377c0eedaBe001230Ca591dE77611B6Bbd3CCcC",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreig55znzpxulateaj5kpxqez7fs5b46hjjr6pt62zp7p2b77hlal54",
-      "createdAt": "2026-12-17 17:27:44",
-      "poolId": "0xa82b0eab14af440c14670b4194887fb8042ac48a63109436935887ab71763a4a",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreig55znzpxulateaj5kpxqez7fs5b46hjjr6pt62zp7p2b77hlal54",
-        "verified": false,
-        "operatorAddress": "0x373b10b21129766586074249c153FFb39C0DF1F2",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x373b10b21129766586074249c153FFb39C0DF1F2",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xa82b0eab14af440c14670b4194887fb8042ac48a63109436935887ab71763a4a",
-      "basescanUrl": "https://basescan.org/token/0xE377c0eedaBe001230Ca591dE77611B6Bbd3CCcC",
-      "source": "clanker",
-      "volume24h": 39768.07,
-      "txns24h": 465
-    },
-    {
       "tokenName": "Celebration Hub",
       "tokenSymbol": "CELEBRATE",
       "tokenAddress": "0x6A9b3f2c2B88b0417aedAa8C6A7F0363879CcCcC",
@@ -204,28 +182,6 @@
       "source": "clanker",
       "volume24h": 191314.02,
       "txns24h": 1793
-    },
-    {
-      "tokenName": "Agent Ant",
-      "tokenSymbol": "AANT",
-      "tokenAddress": "0xED7a203d3A2D50c087DBe7441062bC72fd9FCCcC",
-      "imageUrl": null,
-      "createdAt": "2026-12-17 15:56:42",
-      "poolId": "0x0dcb035c67ed95f02fdfe9250e837135544c4f82c963d347fc66d84a285d3d10",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": null,
-        "verified": false,
-        "operatorAddress": "0xC0E259e5e08Fc8F917198a9d21042E360412e5dC",
-        "profileUrl": null
-      },
-      "feeRecipient": "0xC0E259e5e08Fc8F917198a9d21042E360412e5dC",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x0dcb035c67ed95f02fdfe9250e837135544c4f82c963d347fc66d84a285d3d10",
-      "basescanUrl": "https://basescan.org/token/0xED7a203d3A2D50c087DBe7441062bC72fd9FCCcC",
-      "source": "clanker",
-      "volume24h": 178493.17,
-      "txns24h": 2269
     },
     {
       "tokenName": "American Bitcoin Reserve",
@@ -393,7 +349,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeiglkpdd3bbxswa7rylysqj2yt6yp52zpzopf3zxg2dx2bautngiue",
         "verified": false,
-        "operatorAddress": "0x90B905b45f96FBbE334F0CBCD26A5E62C4B70796",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x90B905b45f96FBbE334F0CBCD26A5E62C4B70796",
