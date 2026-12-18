@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 265,
+  "count": 262,
   "items": [
+    {
+      "tokenName": "BrainRot AI",
+      "tokenSymbol": "ROT",
+      "tokenAddress": "0x379D161A485a0D1afa23B45350c8f0F1289aCCCc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreic3gxopat4oyg5pr5wkjmntkgqvqj7zoza62zilbzsggsv7phsx4a",
+      "createdAt": "2026-12-18 15:40:31",
+      "poolId": "0x75df44f0cc1af5893d1d2fc76942d7d1417848e39ad8c3c1587a16d8f6c63505",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreic3gxopat4oyg5pr5wkjmntkgqvqj7zoza62zilbzsggsv7phsx4a",
+        "verified": false,
+        "operatorAddress": "0xD3c3C1807EF8485f9E2F1F36F6F3E97A029Ef6c0",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xD3c3C1807EF8485f9E2F1F36F6F3E97A029Ef6c0",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x75df44f0cc1af5893d1d2fc76942d7d1417848e39ad8c3c1587a16d8f6c63505",
+      "basescanUrl": "https://basescan.org/token/0x379D161A485a0D1afa23B45350c8f0F1289aCCCc",
+      "source": "clanker",
+      "volume24h": 8398.59,
+      "txns24h": 166
+    },
     {
       "tokenName": "RoboClaw",
       "tokenSymbol": "ROBOCLAW",
@@ -184,28 +206,6 @@
       "txns24h": 1793
     },
     {
-      "tokenName": "Runker",
-      "tokenSymbol": "RUNKER",
-      "tokenAddress": "0x5fb8038D241A5F09D6Ed0232157af42792A0CCCc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreifxsn4vwel2qiuk3lb7lu5ybczyled73yyctinf3emwyz2d4gwmri",
-      "createdAt": "2026-12-17 16:28:44",
-      "poolId": "0x0b6a78dbd3a530635d0c4ddb2cb2515bb7b390838b9e4f93fb870f4584febfcf",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreifxsn4vwel2qiuk3lb7lu5ybczyled73yyctinf3emwyz2d4gwmri",
-        "verified": false,
-        "operatorAddress": "0x3992725c35cffb5509A2DA9E2a037D5173D5a620",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x3992725c35cffb5509A2DA9E2a037D5173D5a620",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x0b6a78dbd3a530635d0c4ddb2cb2515bb7b390838b9e4f93fb870f4584febfcf",
-      "basescanUrl": "https://basescan.org/token/0x5fb8038D241A5F09D6Ed0232157af42792A0CCCc",
-      "source": "clanker",
-      "volume24h": 13712.78,
-      "txns24h": 163
-    },
-    {
       "tokenName": "Agent Ant",
       "tokenSymbol": "AANT",
       "tokenAddress": "0xED7a203d3A2D50c087DBe7441062bC72fd9FCCcC",
@@ -228,28 +228,6 @@
       "txns24h": 2269
     },
     {
-      "tokenName": "ClankerSwap",
-      "tokenSymbol": "CSWAP",
-      "tokenAddress": "0x268cA3484C95F9d2A79051EBeB7e3CE71a35CcCc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreigahp6kutwibdw34bg527q7k4lke3pamyssjghar3ya36qwkt6qau",
-      "createdAt": "2026-12-17 15:21:46",
-      "poolId": "0x08a198e48743604c2b675ae18ec6bd6e821c978e3d87c65b70f920de015f9893",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreigahp6kutwibdw34bg527q7k4lke3pamyssjghar3ya36qwkt6qau",
-        "verified": false,
-        "operatorAddress": "0x2C482970208E47fCDD2C2CD87Ad42be4e466C394",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x2C482970208E47fCDD2C2CD87Ad42be4e466C394",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x08a198e48743604c2b675ae18ec6bd6e821c978e3d87c65b70f920de015f9893",
-      "basescanUrl": "https://basescan.org/token/0x268cA3484C95F9d2A79051EBeB7e3CE71a35CcCc",
-      "source": "clanker",
-      "volume24h": 6907.37,
-      "txns24h": 103
-    },
-    {
       "tokenName": "American Bitcoin Reserve",
       "tokenSymbol": "ABR",
       "tokenAddress": "0xfa40CfCe2c3133747D6019c3A99486d2885c8a1C",
@@ -270,28 +248,6 @@
       "source": "clanker",
       "volume24h": 22416.95,
       "txns24h": 254
-    },
-    {
-      "tokenName": "United States Quantum Reserve",
-      "tokenSymbol": "USQR",
-      "tokenAddress": "0xD8459d92CDB2dfa59d2E9D43b82b72d7A8bbdaFD",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeihd2bg7mrztcohktt4wb4tipt6ftpydu4rhxohkuwzfwbcfq2b7iu",
-      "createdAt": "2026-12-17 14:40:51",
-      "poolId": "0x39bcf3902a397ed0f462b212dbdd224edee3a1f46d6bea5ba00b078eeb49e1c1",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeihd2bg7mrztcohktt4wb4tipt6ftpydu4rhxohkuwzfwbcfq2b7iu",
-        "verified": false,
-        "operatorAddress": "0xcdB0eF598ea41c0C3050DEF448675C99eAF87Bbc",
-        "profileUrl": null
-      },
-      "feeRecipient": "0xcdB0eF598ea41c0C3050DEF448675C99eAF87Bbc",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x39bcf3902a397ed0f462b212dbdd224edee3a1f46d6bea5ba00b078eeb49e1c1",
-      "basescanUrl": "https://basescan.org/token/0xD8459d92CDB2dfa59d2E9D43b82b72d7A8bbdaFD",
-      "source": "clanker",
-      "volume24h": 46172.17,
-      "txns24h": 168
     },
     {
       "tokenName": "GTFS",
@@ -358,28 +314,6 @@
       "source": "clanker",
       "volume24h": 46935.95,
       "txns24h": 280
-    },
-    {
-      "tokenName": "USCR",
-      "tokenSymbol": "USCR",
-      "tokenAddress": "0x4a90ed299c663ce893AA2d4C14bC0f67a7f572cb",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiajjcgdywxl35m2lcidna4rigrb47img4lw4q5on4kaq5vfm6myum",
-      "createdAt": "2026-12-17 04:31:17",
-      "poolId": "0x90033c891eb0f6311d3c5c285c2b47d98b5857427f8ce7c689e8f73f39063292",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiajjcgdywxl35m2lcidna4rigrb47img4lw4q5on4kaq5vfm6myum",
-        "verified": false,
-        "operatorAddress": "0x98978c4671cdB5f7d5A060ee8b73497FCBE6a667",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x98978c4671cdB5f7d5A060ee8b73497FCBE6a667",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x90033c891eb0f6311d3c5c285c2b47d98b5857427f8ce7c689e8f73f39063292",
-      "basescanUrl": "https://basescan.org/token/0x4a90ed299c663ce893AA2d4C14bC0f67a7f572cb",
-      "source": "clanker",
-      "volume24h": 49774.62,
-      "txns24h": 281
     },
     {
       "tokenName": "Public American Dividend",
