@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 266,
+  "count": 265,
   "items": [
+    {
+      "tokenName": "USQR",
+      "tokenSymbol": "USQR",
+      "tokenAddress": "0x6e876cca4E92F404A414E091E0a4C07c10bA3adb",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeihd2bg7mrztcohktt4wb4tipt6ftpydu4rhxohkuwzfwbcfq2b7iu",
+      "createdAt": "2026-12-18 03:08:43",
+      "poolId": "0x825ACB64939A68f31c9473f3212dBc70022E4e95",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeihd2bg7mrztcohktt4wb4tipt6ftpydu4rhxohkuwzfwbcfq2b7iu",
+        "verified": false,
+        "operatorAddress": "0xb2d2E1Fb509c7C2dd44EB7cE29e37Eab8Faef780",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xb2d2E1Fb509c7C2dd44EB7cE29e37Eab8Faef780",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x825acb64939a68f31c9473f3212dbc70022e4e95",
+      "basescanUrl": "https://basescan.org/token/0x6e876cca4E92F404A414E091E0a4C07c10bA3adb",
+      "source": "clanker",
+      "volume24h": 10963.52,
+      "txns24h": 119
+    },
     {
       "tokenName": "Machine Arena",
       "tokenSymbol": "ARENA",
@@ -382,28 +404,6 @@
       "txns24h": 332
     },
     {
-      "tokenName": "Ticker Kombat",
-      "tokenSymbol": "TKOMBAT",
-      "tokenAddress": "0xC94e0252786e0C97FcE9977951EB84944d71cccC",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreicavvb6ioq65am7sa4s7pqnphnedcnzalromnnhq4epoluoqfugji",
-      "createdAt": "2026-12-17 01:17:09",
-      "poolId": "0xdda87883b60c41884f64a40ae330af439c43f66b987a45096cb8a1327eb6e293",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreicavvb6ioq65am7sa4s7pqnphnedcnzalromnnhq4epoluoqfugji",
-        "verified": false,
-        "operatorAddress": "0x5C5e880b69D58f4132c2a61370882Dd5D9D3736c",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x5C5e880b69D58f4132c2a61370882Dd5D9D3736c",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xdda87883b60c41884f64a40ae330af439c43f66b987a45096cb8a1327eb6e293",
-      "basescanUrl": "https://basescan.org/token/0xC94e0252786e0C97FcE9977951EB84944d71cccC",
-      "source": "clanker",
-      "volume24h": 25067.21,
-      "txns24h": 319
-    },
-    {
       "tokenName": "NOAF",
       "tokenSymbol": "NOAF",
       "tokenAddress": "0xdf3e99372BAc68077107B84Fd679257eC1cdFa0C",
@@ -710,28 +710,6 @@
       "source": "clanker",
       "volume24h": 1648.61,
       "txns24h": 716
-    },
-    {
-      "tokenName": "Nation al Oi l Tru s t Fund",
-      "tokenSymbol": "NOTF",
-      "tokenAddress": "0x741D9B19F49433dcb65A8BfBF2e266F207151942",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeiglkpdd3bbxswa7rylysqj2yt6yp52zpzopf3zxg2dx2bautngiue",
-      "createdAt": "2026-12-12 04:23:16",
-      "poolId": "0x862a40d5fef25f7ac90d1a6ee853439e5c563e976ef08a4ddba780be818aa9bf",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeiglkpdd3bbxswa7rylysqj2yt6yp52zpzopf3zxg2dx2bautngiue",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0xD142FD5f989B9A708965Ae3c8AeAF674de9e4785",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x862a40d5fef25f7ac90d1a6ee853439e5c563e976ef08a4ddba780be818aa9bf",
-      "basescanUrl": "https://basescan.org/token/0x741D9B19F49433dcb65A8BfBF2e266F207151942",
-      "source": "clanker",
-      "volume24h": 57256.04,
-      "txns24h": 175
     },
     {
       "tokenName": "United States Power Reserve",
