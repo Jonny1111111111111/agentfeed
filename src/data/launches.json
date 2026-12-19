@@ -5,7 +5,7 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 255,
+  "count": 253,
   "items": [
     {
       "tokenName": "Clanker Wrapped",
@@ -28,50 +28,6 @@
       "source": "clanker",
       "volume24h": 135148.50999999998,
       "txns24h": 1596
-    },
-    {
-      "tokenName": "BrainRot AI",
-      "tokenSymbol": "ROT",
-      "tokenAddress": "0x379D161A485a0D1afa23B45350c8f0F1289aCCCc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreic3gxopat4oyg5pr5wkjmntkgqvqj7zoza62zilbzsggsv7phsx4a",
-      "createdAt": "2026-12-18 15:40:31",
-      "poolId": "0x75df44f0cc1af5893d1d2fc76942d7d1417848e39ad8c3c1587a16d8f6c63505",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreic3gxopat4oyg5pr5wkjmntkgqvqj7zoza62zilbzsggsv7phsx4a",
-        "verified": false,
-        "operatorAddress": "0xD3c3C1807EF8485f9E2F1F36F6F3E97A029Ef6c0",
-        "profileUrl": null
-      },
-      "feeRecipient": "0xD3c3C1807EF8485f9E2F1F36F6F3E97A029Ef6c0",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x75df44f0cc1af5893d1d2fc76942d7d1417848e39ad8c3c1587a16d8f6c63505",
-      "basescanUrl": "https://basescan.org/token/0x379D161A485a0D1afa23B45350c8f0F1289aCCCc",
-      "source": "clanker",
-      "volume24h": 8398.59,
-      "txns24h": 166
-    },
-    {
-      "tokenName": "RoboClaw",
-      "tokenSymbol": "ROBOCLAW",
-      "tokenAddress": "0x32Ace0102b8e7EF5E3F30f6E137dd25C93943140",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeifgf3lw3ievbq6d6stiqe6ojulo6a4kpgutrroe7hqkaqs3ofvxri",
-      "createdAt": "2026-12-18 11:30:15",
-      "poolId": "0xa0fecfa71cf9780d45c732d7bf14878a58b584a19e0dda9da73f614ef2812e27",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeifgf3lw3ievbq6d6stiqe6ojulo6a4kpgutrroe7hqkaqs3ofvxri",
-        "verified": false,
-        "operatorAddress": "0x0B036F5Aeb89aB3dB43D73C26E94336EE23FD5Fc",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x0B036F5Aeb89aB3dB43D73C26E94336EE23FD5Fc",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xa0fecfa71cf9780d45c732d7bf14878a58b584a19e0dda9da73f614ef2812e27",
-      "basescanUrl": "https://basescan.org/token/0x32Ace0102b8e7EF5E3F30f6E137dd25C93943140",
-      "source": "clanker",
-      "volume24h": 57872.43,
-      "txns24h": 842
     },
     {
       "tokenName": "MCU",
@@ -217,7 +173,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeialyx4r2q6vlq7or52tq3awj2i6uvukqxf5zbsixx4lxnmmxfjwim",
         "verified": false,
-        "operatorAddress": "0x6E7d1dE9B3722efB84C04ed6584234B20645c17C",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x6E7d1dE9B3722efB84C04ed6584234B20645c17C",

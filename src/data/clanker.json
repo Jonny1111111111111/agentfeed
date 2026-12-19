@@ -1,17 +1,15 @@
 {
-  "generatedAt": "2026-12-19T11:18:48.636Z",
+  "generatedAt": "2026-12-19T16:21:31.994Z",
   "source": "clanker.world API + v4 factory 0xE85A59c628F7d27878ACeB4bf3b35733630083a9",
   "factory": "0xE85A59c628F7d27878ACeB4bf3b35733630083a9",
   "sources": {
-    "api": 676,
+    "api": 686,
     "chain": 0,
-    "persisted": 27
+    "persisted": 25
   },
-  "count": 25,
+  "count": 23,
   "addresses": [
     "0xc4e92e620e68730e29e0f331f4038d68c663cccc",
-    "0x379d161a485a0d1afa23b45350c8f0f1289acccc",
-    "0x32ace0102b8e7ef5e3f30f6e137dd25c93943140",
     "0x9c73c767ec4ab7fe6f2dc49faf3b471c3ab62203",
     "0xa86d148bf0ffaedddfc49cdceb4111ba59409f8d",
     "0x1f03077716b3946491660162f1f93c84788a9c2b",
@@ -55,52 +53,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x9dcbc59cb04996769a6ba320e8fc2b7514eb6ebdd338d95a7d2b72fb0121b0a1",
       "basescanUrl": "https://basescan.org/token/0xc4E92e620e68730E29E0F331F4038D68C663CCCc",
       "source": "clanker",
-      "volume24h": 144621.43,
-      "txns24h": 1711
-    },
-    {
-      "tokenName": "BrainRot AI",
-      "tokenSymbol": "ROT",
-      "tokenAddress": "0x379D161A485a0D1afa23B45350c8f0F1289aCCCc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreic3gxopat4oyg5pr5wkjmntkgqvqj7zoza62zilbzsggsv7phsx4a",
-      "createdAt": "2026-12-18 15:40:31",
-      "poolId": "0x75df44f0cc1af5893d1d2fc76942d7d1417848e39ad8c3c1587a16d8f6c63505",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreic3gxopat4oyg5pr5wkjmntkgqvqj7zoza62zilbzsggsv7phsx4a",
-        "verified": false,
-        "operatorAddress": "0xD3c3C1807EF8485f9E2F1F36F6F3E97A029Ef6c0",
-        "profileUrl": null
-      },
-      "feeRecipient": "0xD3c3C1807EF8485f9E2F1F36F6F3E97A029Ef6c0",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x75df44f0cc1af5893d1d2fc76942d7d1417848e39ad8c3c1587a16d8f6c63505",
-      "basescanUrl": "https://basescan.org/token/0x379D161A485a0D1afa23B45350c8f0F1289aCCCc",
-      "source": "clanker",
-      "volume24h": 8411.72,
-      "txns24h": 167
-    },
-    {
-      "tokenName": "RoboClaw",
-      "tokenSymbol": "ROBOCLAW",
-      "tokenAddress": "0x32Ace0102b8e7EF5E3F30f6E137dd25C93943140",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeifgf3lw3ievbq6d6stiqe6ojulo6a4kpgutrroe7hqkaqs3ofvxri",
-      "createdAt": "2026-12-18 11:30:15",
-      "poolId": "0xa0fecfa71cf9780d45c732d7bf14878a58b584a19e0dda9da73f614ef2812e27",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeifgf3lw3ievbq6d6stiqe6ojulo6a4kpgutrroe7hqkaqs3ofvxri",
-        "verified": false,
-        "operatorAddress": "0x0B036F5Aeb89aB3dB43D73C26E94336EE23FD5Fc",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x0B036F5Aeb89aB3dB43D73C26E94336EE23FD5Fc",
-      "dexscreenerUrl": "https://dexscreener.com/base/0xa0fecfa71cf9780d45c732d7bf14878a58b584a19e0dda9da73f614ef2812e27",
-      "basescanUrl": "https://basescan.org/token/0x32Ace0102b8e7EF5E3F30f6E137dd25C93943140",
-      "source": "clanker",
-      "volume24h": 65160.46,
-      "txns24h": 994
+      "volume24h": 144849.03,
+      "txns24h": 1716
     },
     {
       "tokenName": "MCU",
@@ -121,7 +75,7 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x8ec33e18167022abe847209947f824cf4a9bece9",
       "basescanUrl": "https://basescan.org/token/0x9c73C767eC4Ab7fe6f2DC49fAF3B471C3ab62203",
       "source": "clanker",
-      "volume24h": 19567.75,
+      "volume24h": 19871.05,
       "txns24h": 8578
     },
     {
@@ -143,8 +97,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x7403c34c49b132c8b18058e0ccbce86ccb061bc6",
       "basescanUrl": "https://basescan.org/token/0xa86D148Bf0fFAEddDFC49CdcEB4111Ba59409f8d",
       "source": "clanker",
-      "volume24h": 19572.57,
-      "txns24h": 8577
+      "volume24h": 19826.85,
+      "txns24h": 8575
     },
     {
       "tokenName": "GTFS",
@@ -165,8 +119,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x4bf194d574016bb7886797937150746d70dfbf6b",
       "basescanUrl": "https://basescan.org/token/0x1F03077716b3946491660162F1f93c84788A9C2B",
       "source": "clanker",
-      "volume24h": 19558.41,
-      "txns24h": 8577
+      "volume24h": 19875.3,
+      "txns24h": 8575
     },
     {
       "tokenName": "USQR",
@@ -187,8 +141,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x825acb64939a68f31c9473f3212dbc70022e4e95",
       "basescanUrl": "https://basescan.org/token/0x6e876cca4E92F404A414E091E0a4C07c10bA3adb",
       "source": "clanker",
-      "volume24h": 19571.05,
-      "txns24h": 8580
+      "volume24h": 19862.22,
+      "txns24h": 8577
     },
     {
       "tokenName": "Celebration Hub",
@@ -209,8 +163,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x13c6626a084bd02045bb1cdfa50d7136c3eb3150d764d7884d675d137be1cbd7",
       "basescanUrl": "https://basescan.org/token/0x6A9b3f2c2B88b0417aedAa8C6A7F0363879CcCcC",
       "source": "clanker",
-      "volume24h": 5027.8099999999995,
-      "txns24h": 133
+      "volume24h": 8173.08,
+      "txns24h": 145
     },
     {
       "tokenName": "American Bitcoin Reserve",
@@ -231,8 +185,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x80042209b795f0b9c9cfa7171817046e5bc5744ed15ad24305ae171dba9fae41",
       "basescanUrl": "https://basescan.org/token/0xfa40CfCe2c3133747D6019c3A99486d2885c8a1C",
       "source": "clanker",
-      "volume24h": 2622.49,
-      "txns24h": 863
+      "volume24h": 2652.39,
+      "txns24h": 862
     },
     {
       "tokenName": "GTFS",
@@ -246,15 +200,15 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeialyx4r2q6vlq7or52tq3awj2i6uvukqxf5zbsixx4lxnmmxfjwim",
         "verified": false,
-        "operatorAddress": "0x6E7d1dE9B3722efB84C04ed6584234B20645c17C",
+        "operatorAddress": null,
         "profileUrl": null
       },
-      "feeRecipient": "0x6E7d1dE9B3722efB84C04ed6584234B20645c17C",
+      "feeRecipient": null,
       "dexscreenerUrl": "https://dexscreener.com/base/0x035dfb9b0f77fc2e9bf11165d6e8079d77c81266d040ac367a22f61ac045ea74",
       "basescanUrl": "https://basescan.org/token/0xc2B21c51acb98858A037f7263506A87F5FFA021D",
       "source": "clanker",
-      "volume24h": 2593.93,
-      "txns24h": 863
+      "volume24h": 2648.11,
+      "txns24h": 864
     },
     {
       "tokenName": "United States Federal Fund",
@@ -275,8 +229,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x4a878eafa81aa2a99ed5cc6abd496ce96e1b3fcac5cb7ddf5e7102fa88b6e3ba",
       "basescanUrl": "https://basescan.org/token/0x7D7f2021762800014AD130cd9411F505f776D2cF",
       "source": "clanker",
-      "volume24h": 2706.2,
-      "txns24h": 864
+      "volume24h": 2669.95,
+      "txns24h": 863
     },
     {
       "tokenName": "Public American Dividend",
@@ -297,7 +251,7 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x9769b67c3794c09246a3b7d5595f9e7bdd85d4f4ae1ac9b05e0f08d61ca83e64",
       "basescanUrl": "https://basescan.org/token/0x3e723e958D735A1e6A883C43EE25760D11d1e337",
       "source": "clanker",
-      "volume24h": 2612.96,
+      "volume24h": 2640.76,
       "txns24h": 863
     },
     {
@@ -319,7 +273,7 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xa04a456c17c7b361a17a9b197a276777b5746bdbcafbf453a9bfd2ad26fec672",
       "basescanUrl": "https://basescan.org/token/0xc31Aa2B05fFB976F0f12927436F5b6E104665fb6",
       "source": "clanker",
-      "volume24h": 2643.4,
+      "volume24h": 2681.09,
       "txns24h": 863
     },
     {
@@ -341,8 +295,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x4374517b0c56f27b0b1cbdd3f9ed248f923eea8fb401b271fdc0c8a1cb8a7790",
       "basescanUrl": "https://basescan.org/token/0x78df7Dc802273Fa6E69c86bEeeE4e004e7854f4e",
       "source": "clanker",
-      "volume24h": 2603.82,
-      "txns24h": 863
+      "volume24h": 2629.7,
+      "txns24h": 862
     },
     {
       "tokenName": "Nation al Oi l Tru s t Fund",
@@ -363,8 +317,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x4be085f33e0e9e330e5fba1299b934e3ceb8f827e9881b456bc81716c5fefb25",
       "basescanUrl": "https://basescan.org/token/0xEbC38d1d8eF982181E8d6A37DA0034fEf33411ec",
       "source": "clanker",
-      "volume24h": 2644.05,
-      "txns24h": 863
+      "volume24h": 2704.91,
+      "txns24h": 862
     },
     {
       "tokenName": "NOAF",
@@ -385,7 +339,7 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x8079a0f48ecca846663addf866664b23f8df8ded59abba1f03a3c4f2e01ea8f1",
       "basescanUrl": "https://basescan.org/token/0xdf3e99372BAc68077107B84Fd679257eC1cdFa0C",
       "source": "clanker",
-      "volume24h": 2633.54,
+      "volume24h": 2681.8,
       "txns24h": 862
     },
     {
@@ -407,8 +361,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x1d1227c394b1a617ede3626fd2df0f69878982ad7633257705a46760dc95d719",
       "basescanUrl": "https://basescan.org/token/0x469E792331dE102649dF72fF3F5817e00D58D4BE",
       "source": "clanker",
-      "volume24h": 2639.79,
-      "txns24h": 863
+      "volume24h": 2694.47,
+      "txns24h": 864
     },
     {
       "tokenName": "NBC",
@@ -429,7 +383,7 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xd8a01ad28afc6c5e9ea0c3e432994b7983b46991e484a2900c13edf8b20c5dcf",
       "basescanUrl": "https://basescan.org/token/0x4A6C6290cBA2ffb474aa7D8142a738d4Cc0B7524",
       "source": "clanker",
-      "volume24h": 2635.94,
+      "volume24h": 2662.04,
       "txns24h": 867
     },
     {
@@ -451,8 +405,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x12e2317807f8a2c6a4048a146785fac86ca0a517",
       "basescanUrl": "https://basescan.org/token/0xbF612dbCCACff685b05a612714FB45457a403250",
       "source": "clanker",
-      "volume24h": 19483.93,
-      "txns24h": 8578
+      "volume24h": 19880.88,
+      "txns24h": 8580
     },
     {
       "tokenName": "USPR",
@@ -473,8 +427,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x2d978408b10c5c6b058f571a65abdd4380c89d1e",
       "basescanUrl": "https://basescan.org/token/0x8431B3480C97838aBC2A02dCaa933CfD506E9035",
       "source": "clanker",
-      "volume24h": 20119.18,
-      "txns24h": 8587
+      "volume24h": 20459.74,
+      "txns24h": 8586
     },
     {
       "tokenName": "United States Oil Ventures",
@@ -495,8 +449,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x64dc6e760a8552dd0d2d1c0f2e7f2a21014ceb794e70753eba11ad0a63ed76c5",
       "basescanUrl": "https://basescan.org/token/0xA7410D1F5E86a691022A0a91CDbdd7c1dA28D6FD",
       "source": "clanker",
-      "volume24h": 2608.12,
-      "txns24h": 864
+      "volume24h": 2653.42,
+      "txns24h": 863
     },
     {
       "tokenName": "UNITED GOLD RESERVE",
@@ -517,7 +471,7 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x8eb82edc93754ae13e42784dac78aa8c4d03ce9a8b8326dfb6aa09fe5d63fd1f",
       "basescanUrl": "https://basescan.org/token/0xB987eE35E2e6329EF641B42CAc247D8D6b1a10Dc",
       "source": "clanker",
-      "volume24h": 2627.96,
+      "volume24h": 2669.95,
       "txns24h": 866
     },
     {
@@ -539,8 +493,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xc8b14061c708c6f0018946dee5a8d870eb2e1fe481cf0222bbd91e5bf1ddbdb5",
       "basescanUrl": "https://basescan.org/token/0x3537Bc5587958a4D971Fc5FAc3Ca0D1e69be4378",
       "source": "clanker",
-      "volume24h": 19224.54,
-      "txns24h": 678
+      "volume24h": 18695.13,
+      "txns24h": 496
     },
     {
       "tokenName": "USAR",
@@ -561,8 +515,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0x602d531048885c1d2b3a9da59bef2be8b668e964",
       "basescanUrl": "https://basescan.org/token/0xaD7b771161cb53d1287d1d9a697A39D12E984d97",
       "source": "clanker",
-      "volume24h": 19556.75,
-      "txns24h": 8580
+      "volume24h": 19885.51,
+      "txns24h": 8579
     },
     {
       "tokenName": "United States Power Reserve",
@@ -583,8 +537,8 @@
       "dexscreenerUrl": "https://dexscreener.com/base/0xd9d3d357f27c627fa81c48774ac3722ec18175977af37d2d75852ca99c240181",
       "basescanUrl": "https://basescan.org/token/0x577A05811fB778d351dF7D5D43a52F1C8b713a58",
       "source": "clanker",
-      "volume24h": 25146.21,
-      "txns24h": 665
+      "volume24h": 24619.43,
+      "txns24h": 483
     }
   ]
 }
