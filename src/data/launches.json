@@ -5,7 +5,7 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 252,
+  "count": 250,
   "items": [
     {
       "tokenName": "BaseDuck",
@@ -107,7 +107,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeidmy6tutmadkoq2xp3gbwbotp3tjmiyj6ih5pmpwymhuclhpqsr6e",
         "verified": false,
-        "operatorAddress": "0xCbE1a739e35Db68EfA3fac50E75ecF41ca632772",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xCbE1a739e35Db68EfA3fac50E75ecF41ca632772",
@@ -129,7 +129,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeiapsybmqwge7goykjjx7d5popvhut467yxa4m4c3imbkqvq4vlwzy",
         "verified": false,
-        "operatorAddress": "0x3c4A8086651BCa78bf3c9e565688C9CdD23A69c6",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x3c4A8086651BCa78bf3c9e565688C9CdD23A69c6",
@@ -151,7 +151,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreicujglexyds44vi4aesv2mqq2jhebjbxt4jhfnrsrkp7jxbc5d6la",
         "verified": false,
-        "operatorAddress": "0x6e47c18166410DfEb34a742C718E98c861EafB20",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x6e47c18166410DfEb34a742C718E98c861EafB20",
@@ -173,7 +173,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeihd2bg7mrztcohktt4wb4tipt6ftpydu4rhxohkuwzfwbcfq2b7iu",
         "verified": false,
-        "operatorAddress": "0xb2d2E1Fb509c7C2dd44EB7cE29e37Eab8Faef780",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0xb2d2E1Fb509c7C2dd44EB7cE29e37Eab8Faef780",
@@ -204,28 +204,6 @@
       "source": "clanker",
       "volume24h": 22416.95,
       "txns24h": 254
-    },
-    {
-      "tokenName": "GTFS",
-      "tokenSymbol": "GTFS",
-      "tokenAddress": "0xc2B21c51acb98858A037f7263506A87F5FFA021D",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeialyx4r2q6vlq7or52tq3awj2i6uvukqxf5zbsixx4lxnmmxfjwim",
-      "createdAt": "2026-12-17 12:54:11",
-      "poolId": "0x035dfb9b0f77fc2e9bf11165d6e8079d77c81266d040ac367a22f61ac045ea74",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeialyx4r2q6vlq7or52tq3awj2i6uvukqxf5zbsixx4lxnmmxfjwim",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x6E7d1dE9B3722efB84C04ed6584234B20645c17C",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x035dfb9b0f77fc2e9bf11165d6e8079d77c81266d040ac367a22f61ac045ea74",
-      "basescanUrl": "https://basescan.org/token/0xc2B21c51acb98858A037f7263506A87F5FFA021D",
-      "source": "clanker",
-      "volume24h": 13928.76,
-      "txns24h": 324
     },
     {
       "tokenName": "United States Federal Fund",
@@ -446,28 +424,6 @@
       "source": "clanker",
       "volume24h": 15444.59,
       "txns24h": 2541
-    },
-    {
-      "tokenName": "UNITED GOLD RESERVE",
-      "tokenSymbol": "UGR",
-      "tokenAddress": "0xB987eE35E2e6329EF641B42CAc247D8D6b1a10Dc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafybeiapsybmqwge7goykjjx7d5popvhut467yxa4m4c3imbkqvq4vlwzy",
-      "createdAt": "2026-12-14 01:58:04",
-      "poolId": "0x8eb82edc93754ae13e42784dac78aa8c4d03ce9a8b8326dfb6aa09fe5d63fd1f",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafybeiapsybmqwge7goykjjx7d5popvhut467yxa4m4c3imbkqvq4vlwzy",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0xd3F0eC86554C09713B8266D7CaB60E93997C549c",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x8eb82edc93754ae13e42784dac78aa8c4d03ce9a8b8326dfb6aa09fe5d63fd1f",
-      "basescanUrl": "https://basescan.org/token/0xB987eE35E2e6329EF641B42CAc247D8D6b1a10Dc",
-      "source": "clanker",
-      "volume24h": 49279.97,
-      "txns24h": 370
     },
     {
       "tokenName": "USAR",
