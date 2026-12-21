@@ -5,8 +5,52 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 251,
+  "count": 252,
   "items": [
+    {
+      "tokenName": "BaseDuck",
+      "tokenSymbol": "BASEDUCK",
+      "tokenAddress": "0x70c2f6A77fcD8160fFcd6dF1e9ddAF4a1fb3cCcC",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiatwbnpmz6jd6hlputveh7xtxstc7pl5z3nybo6cwhgxjvrhbglym",
+      "createdAt": "2026-12-21 01:47:27",
+      "poolId": "0x9dfe42e77cf9b7d98c01c06168efd47b17df67f734da4ba788b90dfc6a6f5662",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiatwbnpmz6jd6hlputveh7xtxstc7pl5z3nybo6cwhgxjvrhbglym",
+        "verified": false,
+        "operatorAddress": "0x0B036F5Aeb89aB3dB43D73C26E94336EE23FD5Fc",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x0B036F5Aeb89aB3dB43D73C26E94336EE23FD5Fc",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x9dfe42e77cf9b7d98c01c06168efd47b17df67f734da4ba788b90dfc6a6f5662",
+      "basescanUrl": "https://basescan.org/token/0x70c2f6A77fcD8160fFcd6dF1e9ddAF4a1fb3cCcC",
+      "source": "clanker",
+      "volume24h": 17097.96,
+      "txns24h": 216
+    },
+    {
+      "tokenName": "Try Quantum World",
+      "tokenSymbol": "TRYQ",
+      "tokenAddress": "0x568ba4fCF63A2b962aa187e0698C2FD8C318Cccc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreid7pv5vrtgst3iroz2vv3ctk2bdpmryb36dsimgnqovpvdmpj4v6i",
+      "createdAt": "2026-12-20 21:21:22",
+      "poolId": "0xe90f6896056cc7d3e8d8e8eac88f062f56f2afa5c565bfeca5a8ad7d408d3332",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreid7pv5vrtgst3iroz2vv3ctk2bdpmryb36dsimgnqovpvdmpj4v6i",
+        "verified": false,
+        "operatorAddress": "0x22559Dfe5AD4751518d0fE10aace992F251c6b43",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x22559Dfe5AD4751518d0fE10aace992F251c6b43",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xe90f6896056cc7d3e8d8e8eac88f062f56f2afa5c565bfeca5a8ad7d408d3332",
+      "basescanUrl": "https://basescan.org/token/0x568ba4fCF63A2b962aa187e0698C2FD8C318Cccc",
+      "source": "clanker",
+      "volume24h": 6125.82,
+      "txns24h": 103
+    },
     {
       "tokenName": "Based Cap",
       "tokenSymbol": "CAP",
@@ -402,28 +446,6 @@
       "source": "clanker",
       "volume24h": 15444.59,
       "txns24h": 2541
-    },
-    {
-      "tokenName": "United States Oil Ventures",
-      "tokenSymbol": "USOV",
-      "tokenAddress": "0xA7410D1F5E86a691022A0a91CDbdd7c1dA28D6FD",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/QmUwGwx15nhT6tscCtyvZHHRMNtfASJrARg3SnhdL9YCJJ",
-      "createdAt": "2026-12-14 12:13:05",
-      "poolId": "0x64dc6e760a8552dd0d2d1c0f2e7f2a21014ceb794e70753eba11ad0a63ed76c5",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/QmUwGwx15nhT6tscCtyvZHHRMNtfASJrARg3SnhdL9YCJJ",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x7Faea9fAe0E67846926460d2b8b069e08Ae86BA6",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x64dc6e760a8552dd0d2d1c0f2e7f2a21014ceb794e70753eba11ad0a63ed76c5",
-      "basescanUrl": "https://basescan.org/token/0xA7410D1F5E86a691022A0a91CDbdd7c1dA28D6FD",
-      "source": "clanker",
-      "volume24h": 13998.94,
-      "txns24h": 765
     },
     {
       "tokenName": "UNITED GOLD RESERVE",
