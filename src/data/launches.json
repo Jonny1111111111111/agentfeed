@@ -8,6 +8,28 @@
   "count": 249,
   "items": [
     {
+      "tokenName": "RECEIPTS",
+      "tokenSymbol": "RCPT",
+      "tokenAddress": "0xC7815D3777E3544C08576087b0CA27dd778dCCCc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreifdmsr4py25yojzbzl336yospokj5lo54gximwcv4y4q3en74n7c4",
+      "createdAt": "2026-12-22 01:55:13",
+      "poolId": "0x8bb9d3996093daaea88520889a14d1e952383fb8aedc0f4bf632aa7969c008a5",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreifdmsr4py25yojzbzl336yospokj5lo54gximwcv4y4q3en74n7c4",
+        "verified": false,
+        "operatorAddress": "0x9D0052eDB5568b5B9685e4bDb34Ef5b60F50789A",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x9D0052eDB5568b5B9685e4bDb34Ef5b60F50789A",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x8bb9d3996093daaea88520889a14d1e952383fb8aedc0f4bf632aa7969c008a5",
+      "basescanUrl": "https://basescan.org/token/0xC7815D3777E3544C08576087b0CA27dd778dCCCc",
+      "source": "clanker",
+      "volume24h": 39363.4,
+      "txns24h": 613
+    },
+    {
       "tokenName": "CrimePad",
       "tokenSymbol": "CRIME",
       "tokenAddress": "0x2Ff1F32E9C617d6547cd5B92E646994B2b69ccCC",
@@ -226,28 +248,6 @@
       "source": "clanker",
       "volume24h": 98578.99,
       "txns24h": 1397
-    },
-    {
-      "tokenName": "BaseDuck",
-      "tokenSymbol": "BASEDUCK",
-      "tokenAddress": "0x70c2f6A77fcD8160fFcd6dF1e9ddAF4a1fb3cCcC",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiatwbnpmz6jd6hlputveh7xtxstc7pl5z3nybo6cwhgxjvrhbglym",
-      "createdAt": "2026-12-21 01:47:27",
-      "poolId": "0x9dfe42e77cf9b7d98c01c06168efd47b17df67f734da4ba788b90dfc6a6f5662",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiatwbnpmz6jd6hlputveh7xtxstc7pl5z3nybo6cwhgxjvrhbglym",
-        "verified": false,
-        "operatorAddress": "0x0B036F5Aeb89aB3dB43D73C26E94336EE23FD5Fc",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x0B036F5Aeb89aB3dB43D73C26E94336EE23FD5Fc",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x9dfe42e77cf9b7d98c01c06168efd47b17df67f734da4ba788b90dfc6a6f5662",
-      "basescanUrl": "https://basescan.org/token/0x70c2f6A77fcD8160fFcd6dF1e9ddAF4a1fb3cCcC",
-      "source": "clanker",
-      "volume24h": 17097.96,
-      "txns24h": 216
     },
     {
       "tokenName": "Based Cap",
