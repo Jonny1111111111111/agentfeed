@@ -5,8 +5,74 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 249,
+  "count": 252,
   "items": [
+    {
+      "tokenName": "Baro",
+      "tokenSymbol": "BARO",
+      "tokenAddress": "0x22ae5De606BCC1DdD30F48E75c697145F862cccC",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreihc4ihj5rq24v5ewz7to5bsbeo4idbgskwxkk2fob3orxsjzzqe4y",
+      "createdAt": "2026-12-22 12:54:04",
+      "poolId": "0x7a2aab63a9f2bd2ca6e51616f3649674dff784a42594722b68bca0d253e3d6dc",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreihc4ihj5rq24v5ewz7to5bsbeo4idbgskwxkk2fob3orxsjzzqe4y",
+        "verified": false,
+        "operatorAddress": "0xB285bc251131c0Cfdc11ef3a8519Dc5eFCE88959",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xB285bc251131c0Cfdc11ef3a8519Dc5eFCE88959",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x7a2aab63a9f2bd2ca6e51616f3649674dff784a42594722b68bca0d253e3d6dc",
+      "basescanUrl": "https://basescan.org/token/0x22ae5De606BCC1DdD30F48E75c697145F862cccC",
+      "source": "clanker",
+      "volume24h": 21872.69,
+      "txns24h": 333
+    },
+    {
+      "tokenName": "Kaelvarn",
+      "tokenSymbol": "KAVARN",
+      "tokenAddress": "0xde6Af584407685a9c13AdcB087096604dcBAcccc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreibkz6u7vyoymfuslt5jvfc3cgwjeiwvrjnhsskc3ub457qwjfz2yq",
+      "createdAt": "2026-12-22 11:09:26",
+      "poolId": "0x8b896c8c4792823d798ad71314fbd1013f8aa0236da32a28d1bed3b2bdf35488",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibkz6u7vyoymfuslt5jvfc3cgwjeiwvrjnhsskc3ub457qwjfz2yq",
+        "verified": false,
+        "operatorAddress": "0xe4246155F58DCA18a1e52f78BA250E85f045AcA3",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xe4246155F58DCA18a1e52f78BA250E85f045AcA3",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x8b896c8c4792823d798ad71314fbd1013f8aa0236da32a28d1bed3b2bdf35488",
+      "basescanUrl": "https://basescan.org/token/0xde6Af584407685a9c13AdcB087096604dcBAcccc",
+      "source": "clanker",
+      "volume24h": 6993.2,
+      "txns24h": 102
+    },
+    {
+      "tokenName": "Fablet",
+      "tokenSymbol": "FABLET",
+      "tokenAddress": "0x8605779792edAE095E7bd1Cda3987c3f209BCccc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiabefvt6fl57ud4jo7xe2g3hnkvl6xz7hbkubainfs5n4ruir4ahy",
+      "createdAt": "2026-12-22 09:09:06",
+      "poolId": "0xcf5eb98b572375c2ba0e80af05bb1c68999a620b48876b0c34796f8771ca2fce",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiabefvt6fl57ud4jo7xe2g3hnkvl6xz7hbkubainfs5n4ruir4ahy",
+        "verified": false,
+        "operatorAddress": "0xF4bb4d941ee5CEcB897979960854459BbAc0cA0F",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xF4bb4d941ee5CEcB897979960854459BbAc0cA0F",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xcf5eb98b572375c2ba0e80af05bb1c68999a620b48876b0c34796f8771ca2fce",
+      "basescanUrl": "https://basescan.org/token/0x8605779792edAE095E7bd1Cda3987c3f209BCccc",
+      "source": "clanker",
+      "volume24h": 259202.06,
+      "txns24h": 3698
+    },
     {
       "tokenName": "RECEIPTS",
       "tokenSymbol": "RCPT",
