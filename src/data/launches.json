@@ -5,8 +5,52 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 257,
+  "count": 258,
   "items": [
+    {
+      "tokenName": "AI Intern Clanker",
+      "tokenSymbol": "Clanker",
+      "tokenAddress": "0xFdd6fb5B721c41E5F4937510Eb10Aa8c2992cCcc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreibpcqubgcbwupzwe544ghjw5inmzrrbupnj6z2uvnj3nyd6h6t4dy",
+      "createdAt": "2026-12-23 12:13:58",
+      "poolId": "0x0ac3d18392a7c9aceb4f3c6e1138e2606af49d39bfc02428a9e4c236bac744b1",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibpcqubgcbwupzwe544ghjw5inmzrrbupnj6z2uvnj3nyd6h6t4dy",
+        "verified": false,
+        "operatorAddress": "0xe2b03c5e7fA25927F92e27A9331e7DaF5b72C029",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xe2b03c5e7fA25927F92e27A9331e7DaF5b72C029",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x0ac3d18392a7c9aceb4f3c6e1138e2606af49d39bfc02428a9e4c236bac744b1",
+      "basescanUrl": "https://basescan.org/token/0xFdd6fb5B721c41E5F4937510Eb10Aa8c2992cCcc",
+      "source": "clanker",
+      "volume24h": 35758.42,
+      "txns24h": 427
+    },
+    {
+      "tokenName": "Goose in a raincoat",
+      "tokenSymbol": "GOOSE",
+      "tokenAddress": "0x7a7D3544c9eDc97f322e40d0B1FCD85c7ECDcCCc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/QmU343JTNpAf8XhUot5pXYU9mDckPEu3U7m3NS6onB9MJm",
+      "createdAt": "2026-12-23 11:23:48",
+      "poolId": "0x56ce666136ee5533b712d805fe7a57a6b027fd2a3142be9cf7c57c6dcf6807cc",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/QmU343JTNpAf8XhUot5pXYU9mDckPEu3U7m3NS6onB9MJm",
+        "verified": false,
+        "operatorAddress": "0x9d2577415295D077F74e9E330Cd28F6Dde83aCB2",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x9d2577415295D077F74e9E330Cd28F6Dde83aCB2",
+      "dexscreenerUrl": "https://dexscreener.com/base/0x56ce666136ee5533b712d805fe7a57a6b027fd2a3142be9cf7c57c6dcf6807cc",
+      "basescanUrl": "https://basescan.org/token/0x7a7D3544c9eDc97f322e40d0B1FCD85c7ECDcCCc",
+      "source": "clanker",
+      "volume24h": 18067.31,
+      "txns24h": 210
+    },
     {
       "tokenName": "Pizza",
       "tokenSymbol": "PIZZA",
@@ -338,28 +382,6 @@
       "txns24h": 333
     },
     {
-      "tokenName": "Kaelvarn",
-      "tokenSymbol": "KAVARN",
-      "tokenAddress": "0xde6Af584407685a9c13AdcB087096604dcBAcccc",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreibkz6u7vyoymfuslt5jvfc3cgwjeiwvrjnhsskc3ub457qwjfz2yq",
-      "createdAt": "2026-12-22 11:09:26",
-      "poolId": "0x8b896c8c4792823d798ad71314fbd1013f8aa0236da32a28d1bed3b2bdf35488",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibkz6u7vyoymfuslt5jvfc3cgwjeiwvrjnhsskc3ub457qwjfz2yq",
-        "verified": false,
-        "operatorAddress": "0xe4246155F58DCA18a1e52f78BA250E85f045AcA3",
-        "profileUrl": null
-      },
-      "feeRecipient": "0xe4246155F58DCA18a1e52f78BA250E85f045AcA3",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x8b896c8c4792823d798ad71314fbd1013f8aa0236da32a28d1bed3b2bdf35488",
-      "basescanUrl": "https://basescan.org/token/0xde6Af584407685a9c13AdcB087096604dcBAcccc",
-      "source": "clanker",
-      "volume24h": 6993.2,
-      "txns24h": 102
-    },
-    {
       "tokenName": "Fablet",
       "tokenSymbol": "FABLET",
       "tokenAddress": "0x8605779792edAE095E7bd1Cda3987c3f209BCccc",
@@ -393,7 +415,7 @@
         "handle": null,
         "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreifdmsr4py25yojzbzl336yospokj5lo54gximwcv4y4q3en74n7c4",
         "verified": false,
-        "operatorAddress": "0x9D0052eDB5568b5B9685e4bDb34Ef5b60F50789A",
+        "operatorAddress": null,
         "profileUrl": null
       },
       "feeRecipient": "0x9D0052eDB5568b5B9685e4bDb34Ef5b60F50789A",
