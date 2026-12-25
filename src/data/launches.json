@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 242,
+  "count": 243,
   "items": [
+    {
+      "tokenName": "bOHM",
+      "tokenSymbol": "bOHM",
+      "tokenAddress": "0x023A1e63cf3FBccBCD4AC963cC5Ed46Da07ACCcc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreifvie6qy7a6nyv2dh4rrvpep257fhb3qug24g5diibfmcdkiaxbze",
+      "createdAt": "2026-12-25 03:27:36",
+      "poolId": "0xfacf4de403147c626886d8a6a7c22d0e0744ef97b1ca1e40f8971c77cf8f595b",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreifvie6qy7a6nyv2dh4rrvpep257fhb3qug24g5diibfmcdkiaxbze",
+        "verified": false,
+        "operatorAddress": "0x7c58d28EAE6452102087803d367Fc23426f93266",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x7c58d28EAE6452102087803d367Fc23426f93266",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xfacf4de403147c626886d8a6a7c22d0e0744ef97b1ca1e40f8971c77cf8f595b",
+      "basescanUrl": "https://basescan.org/token/0x023A1e63cf3FBccBCD4AC963cC5Ed46Da07ACCcc",
+      "source": "clanker",
+      "volume24h": 73781.55,
+      "txns24h": 1139
+    },
     {
       "tokenName": "Moss",
       "tokenSymbol": "MOSS",
