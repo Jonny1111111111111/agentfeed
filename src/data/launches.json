@@ -5,8 +5,30 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 240,
+  "count": 239,
   "items": [
+    {
+      "tokenName": "CLONK",
+      "tokenSymbol": "CLONK",
+      "tokenAddress": "0x97a236DfaCa2a33263C16B14e27787983333cccc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreibooxuhd6v5bo7yxfun5gh7q275x6otjbokjlxwpdtwdkmb3rncwm",
+      "createdAt": "2026-12-30 14:01:54",
+      "poolId": "0xd17c7932f7ebee36fb5bb140b41bdb8d457e9bd132602cff1caa217b1490a5d8",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreibooxuhd6v5bo7yxfun5gh7q275x6otjbokjlxwpdtwdkmb3rncwm",
+        "verified": false,
+        "operatorAddress": "0xC9b12Ae1FC0D9ddf3ee9d9317811f072245536C8",
+        "profileUrl": null
+      },
+      "feeRecipient": "0xC9b12Ae1FC0D9ddf3ee9d9317811f072245536C8",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xd17c7932f7ebee36fb5bb140b41bdb8d457e9bd132602cff1caa217b1490a5d8",
+      "basescanUrl": "https://basescan.org/token/0x97a236DfaCa2a33263C16B14e27787983333cccc",
+      "source": "clanker",
+      "volume24h": 12389.81,
+      "txns24h": 202
+    },
     {
       "tokenName": "QAN",
       "tokenSymbol": "QAN",
@@ -50,50 +72,6 @@
       "source": "clanker",
       "volume24h": 35901.23,
       "txns24h": 412
-    },
-    {
-      "tokenName": "Bibbvy",
-      "tokenSymbol": "BIBBVY",
-      "tokenAddress": "0x985960051E7183536d246A11e0caCFb58F09ccCC",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreic7isp3melnh4v2kyc365ryd2pomdqcx7qe2cf5e5v4plbwqslod4",
-      "createdAt": "2026-12-29 14:39:45",
-      "poolId": "0x78b20304cb266b230675407cc9150aa3bb9cc6ac1b8e8bbc66ac1e44a294ed67",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreic7isp3melnh4v2kyc365ryd2pomdqcx7qe2cf5e5v4plbwqslod4",
-        "verified": false,
-        "operatorAddress": "0x4194A1F1B9bf5F34ad668d2ee584044843D2e46f",
-        "profileUrl": null
-      },
-      "feeRecipient": "0x4194A1F1B9bf5F34ad668d2ee584044843D2e46f",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x78b20304cb266b230675407cc9150aa3bb9cc6ac1b8e8bbc66ac1e44a294ed67",
-      "basescanUrl": "https://basescan.org/token/0x985960051E7183536d246A11e0caCFb58F09ccCC",
-      "source": "clanker",
-      "volume24h": 33913.57,
-      "txns24h": 458
-    },
-    {
-      "tokenName": "staffa",
-      "tokenSymbol": "STAFFA",
-      "tokenAddress": "0xA27FCf47e2FBf82C342f10CE57De7dEE3C6bccCC",
-      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiharhn32sjpxudfyu3ggaebij2xp3qbmzenj4dxlmfeuustgmcnda",
-      "createdAt": "2026-12-25 19:31:52",
-      "poolId": "0x023527e5abe959be78b9c55e37bdc55208bdc5b8e98d1289f90c431547778a7d",
-      "launcher": {
-        "name": null,
-        "handle": null,
-        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiharhn32sjpxudfyu3ggaebij2xp3qbmzenj4dxlmfeuustgmcnda",
-        "verified": false,
-        "operatorAddress": null,
-        "profileUrl": null
-      },
-      "feeRecipient": "0x0ebF183eB80944d32fF034e3a74856473050c2A7",
-      "dexscreenerUrl": "https://dexscreener.com/base/0x023527e5abe959be78b9c55e37bdc55208bdc5b8e98d1289f90c431547778a7d",
-      "basescanUrl": "https://basescan.org/token/0xA27FCf47e2FBf82C342f10CE57De7dEE3C6bccCC",
-      "source": "clanker",
-      "volume24h": 19519.1,
-      "txns24h": 306
     },
     {
       "tokenName": "UGR",
