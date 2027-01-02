@@ -5,8 +5,52 @@
   "lookbackBlocks": 1296000,
   "fromBlock": 45413817,
   "latestBlock": 46709817,
-  "count": 232,
+  "count": 234,
   "items": [
+    {
+      "tokenName": "Venice Chain",
+      "tokenSymbol": "VVVC",
+      "tokenAddress": "0x76b98E8d0666B6Ef012741576612c5274495CcCc",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreiht566a3vaehl7m5vablvwc6exiwede4hixywrior6x7pl2c56uim",
+      "createdAt": "2027-01-02 07:50:07",
+      "poolId": "0xb0d34d01669b18e9bf499a59080ee531ec3f44e05226945fe2669edd39765008",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreiht566a3vaehl7m5vablvwc6exiwede4hixywrior6x7pl2c56uim",
+        "verified": false,
+        "operatorAddress": "0x2B7B59342437E5797AddeB60782008Da01C51aFb",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x2B7B59342437E5797AddeB60782008Da01C51aFb",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xb0d34d01669b18e9bf499a59080ee531ec3f44e05226945fe2669edd39765008",
+      "basescanUrl": "https://basescan.org/token/0x76b98E8d0666B6Ef012741576612c5274495CcCc",
+      "source": "clanker",
+      "volume24h": 112249.61,
+      "txns24h": 1699
+    },
+    {
+      "tokenName": "UNIO",
+      "tokenSymbol": "UNIO",
+      "tokenAddress": "0x484e2B1584B9C9f72540183859b097A31D81CCcC",
+      "imageUrl": "https://clankerworld.mypinata.cloud/ipfs/bafkreid5iunic4cgyq6254hlwjvlztxksy6n4nm3xpnzbrggqsrsmn3rae",
+      "createdAt": "2027-01-02 01:14:28",
+      "poolId": "0xc88378617ad3d82f42ca370597f87c8622ccd427d2af7cb3f05e0211aa115c93",
+      "launcher": {
+        "name": null,
+        "handle": null,
+        "image": "https://clankerworld.mypinata.cloud/ipfs/bafkreid5iunic4cgyq6254hlwjvlztxksy6n4nm3xpnzbrggqsrsmn3rae",
+        "verified": false,
+        "operatorAddress": "0x59e944859A9928245Fa7632D206D013113C96938",
+        "profileUrl": null
+      },
+      "feeRecipient": "0x59e944859A9928245Fa7632D206D013113C96938",
+      "dexscreenerUrl": "https://dexscreener.com/base/0xc88378617ad3d82f42ca370597f87c8622ccd427d2af7cb3f05e0211aa115c93",
+      "basescanUrl": "https://basescan.org/token/0x484e2B1584B9C9f72540183859b097A31D81CCcC",
+      "source": "clanker",
+      "volume24h": 5161.14,
+      "txns24h": 102
+    },
     {
       "tokenName": "OpenMark",
       "tokenSymbol": "OMARK",
